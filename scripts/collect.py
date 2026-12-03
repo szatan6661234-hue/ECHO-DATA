@@ -420,10 +420,156 @@ def region_rows():
     return [dict(row, source=source)]
 
 
+
+BAEL_SSGK = "https://ssgk.stat.gov.pl/"
+BAEL_INDEX = "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/pracujacy-bezrobotni-bierni-zawodowo-wg-bael"
+BAEL_NUM = r"(\d[\d ]*(?:[,.]\d+)?)"
+
+
+def bael_value(text, pattern):
+    m = re.search(pattern, text)
+    if not m:
+        return None
+    n = number(m.group(1))
+    return float(n) if n is not None else None
+
+
+def bael_quarter(text):
+    m = re.search(r"\bdane za\s+([1-4])\s+kwartal\s+(20\d{2})", text)
+    if not m:
+        m = re.search(r"liczba aktywnych zawodowo w\s+([1-4])\s+kwartale\s+(20\d{2})", text)
+    if not m:
+        return None
+    q, y = map(int, m.groups())
+    return f"{y}-Q{q}"
+
+
+def parse_bael(text, source):
+    t = norm(text).replace("–", "-").replace("−", "-")
+    p = bael_quarter(t)
+    if not p:
+        raise ValueError("BAEL quarter not recognized")
+    active = bael_value(t, r"liczba aktywnych zawodowo w.{0,75}?wyniosla\s+" + BAEL_NUM + r"\s*tys")
+    unemployed = bael_value(t, r"liczba bezrobotnych wedlug kryteriow bael w.{0,80}?wyniosla\s+" + BAEL_NUM + r"\s*tys")
+    if unemployed is None:
+        unemployed = bael_value(t, r"liczba bezrobotnych.{0,85}?wyniosla\s+" + BAEL_NUM + r"\s*tys")
+    if active is None or unemployed is None or not 10000 < active < 25000 or not 0 < unemployed < 5000:
+        raise ValueError("BAEL counts not recognized")
+    rate = bael_value(t, r"stopa bezrobocia wedlug bael w.{0,100}?(?:ukształtowala sie na poziomie|uksztaltowala sie na poziomie|wyniosla)\s+" + BAEL_NUM + r"\s*%")
+    calculated = round(unemployed / active * 100, 1)
+    if rate is not None and abs(rate - calculated) > 0.1:
+        raise ValueError("BAEL rate inconsistent with counts")
+    share = bael_value(t, r"(?:osoby długotrwale bezrobotne|osoby dlugotrwale bezrobotne|przybylo osob dlugotrwale bezrobotnych|osob dlugotrwale bezrobotnych).{0,230}?stanowil[ay]\s+" + BAEL_NUM + r"\s*%\s*ogolu bezrobotnych")
+    if share is None:
+        share = bael_value(t, r"dlugotrwale bezrobotn.{0,180}?stanowil[ay]\s+" + BAEL_NUM + r"\s*%")
+    mean = bael_value(t, r"(?:przecietny czas poszukiwania pracy|czas poszukiwania pracy).{0,140}?\bdo\s+" + BAEL_NUM + r"\s*miesiac")
+    if mean is None:
+        mean = bael_value(t, r"przecietny czas poszukiwania pracy.{0,70}?wyniosl\s+" + BAEL_NUM + r"\s*miesiac")
+    if share is not None and not 0 <= share <= 100:
+        share = None
+    if mean is not None and not 0 < mean < 120:
+        mean = None
+    return {"period": p, "institution": "GUS", "source": source,
+            "rate_pct": rate if rate is not None else calculated,
+            "rate_method": "published" if rate is not None else "calculated_from_rounded_counts",
+            "unemployed_count": int(round(unemployed * 1000)),
+            "labour_force_count": int(round(active * 1000)),
+            "long_term_share_pct": share,
+            "long_term_unemployed_count": int(round(unemployed * share / 100) * 1000) if share is not None else None,
+            "long_term_count_method": "estimated from published share and rounded count; rounded to thousands",
+            "long_term_definition": "13 miesięcy lub dłużej",
+            "mean_search_months": mean,
+            "working_age_population": None, "working_age_period": p,
+            "working_age_definition": "BAEL: ludność rezydująca w mieszkaniach; K 18–59, M 18–64",
+            "release_type": "BAEL quarterly"}
+
+
+def bael_working_age(row):
+    # Find the exact quarterly official release; its DOCX contains the population totals.
+    from zipfile import ZipFile
+    from xml.etree import ElementTree as ET
+    y, q = row["period"].split("-Q")
+    url = f"{BAEL_INDEX}/"
+    soup, actual = html(url)
+    release = None
+    for a in soup.find_all("a", href=True):
+        t = norm(a.get_text(" ", strip=True))
+        href = a["href"]
+        if "wyniki wstepne" in t and f"w {q} kwartale {y}" in t and "archiwum" not in t:
+            release = urljoin(actual, href)
+            break
+    if not release:
+        # New GUS publication portal, stable title.
+        release = GUS_PUBLICATIONS + f"pracujacy-bezrobotni-i-bierni-zawodowo-wyniki-wstepne-badania-aktywnosci-ekonomicznej-ludnosci-w-{q}-kwartale-{y}-r"
+    soup, actual = html(release)
+    texts = [soup.get_text(" ", strip=True)]
+    for a in soup.find_all("a", href=True):
+        href = urljoin(actual, a["href"])
+        if ".docx" not in href.lower() or not (urlsplit(href).hostname or "").endswith(".stat.gov.pl"):
+            continue
+        try:
+            body, _ = get(href)
+            with ZipFile(BytesIO(body)) as z:
+                xml = ET.fromstring(z.read("word/document.xml"))
+                ns = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
+                texts.append(" ".join("".join(n.text or "" for n in p.iter(ns+"t")) for p in xml.iter(ns+"p")))
+                break
+        except Exception:
+            continue
+    for raw in texts:
+        t = norm(raw).replace("–","-")
+        if not re.search(rf"\b{q}\s+kwartale\s+{y}\b", t):
+            continue
+        a = bael_value(t, r"wsrod osob w wieku produkcyjnym.{0,30}?liczba aktywnych zawodowo wyniosla\s+" + BAEL_NUM + r"\s*tys")
+        b = bael_value(t, r"liczba biernych zawodowo w wieku produkcyjnym wyniosla\s+" + BAEL_NUM + r"\s*tys")
+        if a is not None and b is not None and 10000<a<20000 and 1000<b<8000:
+            row["working_age_population"] = int(round((a+b)*1000))
+            row["working_age_source"] = actual
+            row["working_age_method"] = "sum of published active and inactive working-age residents (rounded thousands)"
+            return
+
+
+def bael_rows():
+    # Current SSGK and the official archived editions for previous quarters.
+    urls = [BAEL_SSGK + "Rynek_pracy_BAEL.html"]
+    current = TODAY.strftime("%Y-%m")
+    for i in range(1, 16):
+        ym = previous(current, i)
+        y, m = ym.split("-")
+        if int(m) in (2, 5, 8, 11):
+            urls.append(BAEL_SSGK + f"{m}.{y}/Rynek_pracy_BAEL.html")
+    rows = {}
+    errors = []
+    for url in urls:
+        try:
+            soup, source = html(url)
+            for tag in soup.find_all(["sup","script","style"]):
+                tag.decompose()
+            row = parse_bael(soup.get_text(" ", strip=True), source)
+            rows.setdefault(row["period"], row)
+        except Exception as exc:
+            errors.append(str(exc))
+    if not rows:
+        raise ValueError("BAEL: " + "; ".join(errors))
+    latest_period = max(rows)
+    latest = rows[latest_period]
+    try:
+        bael_working_age(latest)
+    except Exception as exc:
+        print(f"BAEL working-age source: {exc}", file=sys.stderr)
+    y,q = map(int, latest_period.split("-Q"))
+    prior = f"{y if q>1 else y-1}-Q{q-1 if q>1 else 4}"
+    annual = f"{y-1}-Q{q}"
+    for key, p in (("change_qoq_pp",prior),("change_yoy_pp",annual)):
+        latest[key] = round(latest["rate_pct"]-rows[p]["rate_pct"],1) if p in rows else None
+    return list(rows.values())
+
+
 def run():
     collectors = {"cpi": cpi_rows, "registered_unemployment": unemployment_rows,
                   "median_wage": median_rows, "nbp_fx": fx_rows,
-                  "cpi_flash": flash_rows, "registered_unemployment_regions": region_rows}
+                  "cpi_flash": flash_rows, "registered_unemployment_regions": region_rows,
+                  "bael": bael_rows}
     latest = {"schema_version": 1, "series": {}}
     status = {}
     for name, collector in collectors.items():
