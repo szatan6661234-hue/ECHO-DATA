@@ -1,0 +1,1138 @@
+[
+  {
+    "cpi_mom_pct": -0.2,
+    "cpi_yoy_pct": -1.4,
+    "institution": "GUS",
+    "period": "2015-01",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": -0.1,
+    "cpi_yoy_pct": -1.6,
+    "institution": "GUS",
+    "period": "2015-02",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.2,
+    "cpi_yoy_pct": -1.5,
+    "institution": "GUS",
+    "period": "2015-03",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.4,
+    "cpi_yoy_pct": -1.1,
+    "institution": "GUS",
+    "period": "2015-04",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.0,
+    "cpi_yoy_pct": -0.9,
+    "institution": "GUS",
+    "period": "2015-05",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.0,
+    "cpi_yoy_pct": -0.8,
+    "institution": "GUS",
+    "period": "2015-06",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": -0.1,
+    "cpi_yoy_pct": -0.7,
+    "institution": "GUS",
+    "period": "2015-07",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": -0.4,
+    "cpi_yoy_pct": -0.6,
+    "institution": "GUS",
+    "period": "2015-08",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": -0.3,
+    "cpi_yoy_pct": -0.8,
+    "institution": "GUS",
+    "period": "2015-09",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.1,
+    "cpi_yoy_pct": -0.7,
+    "institution": "GUS",
+    "period": "2015-10",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": -0.1,
+    "cpi_yoy_pct": -0.6,
+    "institution": "GUS",
+    "period": "2015-11",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": -0.2,
+    "cpi_yoy_pct": -0.5,
+    "institution": "GUS",
+    "period": "2015-12",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": -0.5,
+    "cpi_yoy_pct": -0.9,
+    "institution": "GUS",
+    "period": "2016-01",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": -0.1,
+    "cpi_yoy_pct": -0.8,
+    "institution": "GUS",
+    "period": "2016-02",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.1,
+    "cpi_yoy_pct": -0.9,
+    "institution": "GUS",
+    "period": "2016-03",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.3,
+    "cpi_yoy_pct": -1.1,
+    "institution": "GUS",
+    "period": "2016-04",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.1,
+    "cpi_yoy_pct": -0.9,
+    "institution": "GUS",
+    "period": "2016-05",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.2,
+    "cpi_yoy_pct": -0.8,
+    "institution": "GUS",
+    "period": "2016-06",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": -0.3,
+    "cpi_yoy_pct": -0.9,
+    "institution": "GUS",
+    "period": "2016-07",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": -0.2,
+    "cpi_yoy_pct": -0.8,
+    "institution": "GUS",
+    "period": "2016-08",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.0,
+    "cpi_yoy_pct": -0.5,
+    "institution": "GUS",
+    "period": "2016-09",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.5,
+    "cpi_yoy_pct": -0.2,
+    "institution": "GUS",
+    "period": "2016-10",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.1,
+    "cpi_yoy_pct": 0.0,
+    "institution": "GUS",
+    "period": "2016-11",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.7,
+    "cpi_yoy_pct": 0.8,
+    "institution": "GUS",
+    "period": "2016-12",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.4,
+    "cpi_yoy_pct": 1.7,
+    "institution": "GUS",
+    "period": "2017-01",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.3,
+    "cpi_yoy_pct": 2.2,
+    "institution": "GUS",
+    "period": "2017-02",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": -0.1,
+    "cpi_yoy_pct": 2.0,
+    "institution": "GUS",
+    "period": "2017-03",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.3,
+    "cpi_yoy_pct": 2.0,
+    "institution": "GUS",
+    "period": "2017-04",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.0,
+    "cpi_yoy_pct": 1.9,
+    "institution": "GUS",
+    "period": "2017-05",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": -0.2,
+    "cpi_yoy_pct": 1.5,
+    "institution": "GUS",
+    "period": "2017-06",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": -0.2,
+    "cpi_yoy_pct": 1.7,
+    "institution": "GUS",
+    "period": "2017-07",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": -0.1,
+    "cpi_yoy_pct": 1.8,
+    "institution": "GUS",
+    "period": "2017-08",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.4,
+    "cpi_yoy_pct": 2.2,
+    "institution": "GUS",
+    "period": "2017-09",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.5,
+    "cpi_yoy_pct": 2.1,
+    "institution": "GUS",
+    "period": "2017-10",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.5,
+    "cpi_yoy_pct": 2.5,
+    "institution": "GUS",
+    "period": "2017-11",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.2,
+    "cpi_yoy_pct": 2.1,
+    "institution": "GUS",
+    "period": "2017-12",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.3,
+    "cpi_yoy_pct": 1.9,
+    "institution": "GUS",
+    "period": "2018-01",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": -0.2,
+    "cpi_yoy_pct": 1.4,
+    "institution": "GUS",
+    "period": "2018-02",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": -0.1,
+    "cpi_yoy_pct": 1.3,
+    "institution": "GUS",
+    "period": "2018-03",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.5,
+    "cpi_yoy_pct": 1.6,
+    "institution": "GUS",
+    "period": "2018-04",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.2,
+    "cpi_yoy_pct": 1.7,
+    "institution": "GUS",
+    "period": "2018-05",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.1,
+    "cpi_yoy_pct": 2.0,
+    "institution": "GUS",
+    "period": "2018-06",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": -0.2,
+    "cpi_yoy_pct": 2.0,
+    "institution": "GUS",
+    "period": "2018-07",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.0,
+    "cpi_yoy_pct": 2.0,
+    "institution": "GUS",
+    "period": "2018-08",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.2,
+    "cpi_yoy_pct": 1.9,
+    "institution": "GUS",
+    "period": "2018-09",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.4,
+    "cpi_yoy_pct": 1.8,
+    "institution": "GUS",
+    "period": "2018-10",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.0,
+    "cpi_yoy_pct": 1.3,
+    "institution": "GUS",
+    "period": "2018-11",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.0,
+    "cpi_yoy_pct": 1.1,
+    "institution": "GUS",
+    "period": "2018-12",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": -0.2,
+    "cpi_yoy_pct": 0.7,
+    "institution": "GUS",
+    "period": "2019-01",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.4,
+    "cpi_yoy_pct": 1.2,
+    "institution": "GUS",
+    "period": "2019-02",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.3,
+    "cpi_yoy_pct": 1.7,
+    "institution": "GUS",
+    "period": "2019-03",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 1.1,
+    "cpi_yoy_pct": 2.2,
+    "institution": "GUS",
+    "period": "2019-04",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.2,
+    "cpi_yoy_pct": 2.4,
+    "institution": "GUS",
+    "period": "2019-05",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.3,
+    "cpi_yoy_pct": 2.6,
+    "institution": "GUS",
+    "period": "2019-06",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.0,
+    "cpi_yoy_pct": 2.9,
+    "institution": "GUS",
+    "period": "2019-07",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.0,
+    "cpi_yoy_pct": 2.9,
+    "institution": "GUS",
+    "period": "2019-08",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.0,
+    "cpi_yoy_pct": 2.6,
+    "institution": "GUS",
+    "period": "2019-09",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.2,
+    "cpi_yoy_pct": 2.5,
+    "institution": "GUS",
+    "period": "2019-10",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.1,
+    "cpi_yoy_pct": 2.6,
+    "institution": "GUS",
+    "period": "2019-11",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.8,
+    "cpi_yoy_pct": 3.4,
+    "institution": "GUS",
+    "period": "2019-12",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.9,
+    "cpi_yoy_pct": 4.3,
+    "institution": "GUS",
+    "period": "2020-01",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.7,
+    "cpi_yoy_pct": 4.7,
+    "institution": "GUS",
+    "period": "2020-02",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.2,
+    "cpi_yoy_pct": 4.6,
+    "institution": "GUS",
+    "period": "2020-03",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": -0.1,
+    "cpi_yoy_pct": 3.4,
+    "institution": "GUS",
+    "period": "2020-04",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": -0.2,
+    "cpi_yoy_pct": 2.9,
+    "institution": "GUS",
+    "period": "2020-05",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.6,
+    "cpi_yoy_pct": 3.3,
+    "institution": "GUS",
+    "period": "2020-06",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": -0.2,
+    "cpi_yoy_pct": 3.0,
+    "institution": "GUS",
+    "period": "2020-07",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": -0.1,
+    "cpi_yoy_pct": 2.9,
+    "institution": "GUS",
+    "period": "2020-08",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.2,
+    "cpi_yoy_pct": 3.2,
+    "institution": "GUS",
+    "period": "2020-09",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.1,
+    "cpi_yoy_pct": 3.1,
+    "institution": "GUS",
+    "period": "2020-10",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.1,
+    "cpi_yoy_pct": 3.0,
+    "institution": "GUS",
+    "period": "2020-11",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.1,
+    "cpi_yoy_pct": 2.4,
+    "institution": "GUS",
+    "period": "2020-12",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 1.3,
+    "cpi_yoy_pct": 2.6,
+    "institution": "GUS",
+    "period": "2021-01",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.5,
+    "cpi_yoy_pct": 2.4,
+    "institution": "GUS",
+    "period": "2021-02",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 1.0,
+    "cpi_yoy_pct": 3.2,
+    "institution": "GUS",
+    "period": "2021-03",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.8,
+    "cpi_yoy_pct": 4.3,
+    "institution": "GUS",
+    "period": "2021-04",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.3,
+    "cpi_yoy_pct": 4.7,
+    "institution": "GUS",
+    "period": "2021-05",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.1,
+    "cpi_yoy_pct": 4.4,
+    "institution": "GUS",
+    "period": "2021-06",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.4,
+    "cpi_yoy_pct": 5.0,
+    "institution": "GUS",
+    "period": "2021-07",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.3,
+    "cpi_yoy_pct": 5.5,
+    "institution": "GUS",
+    "period": "2021-08",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.7,
+    "cpi_yoy_pct": 5.9,
+    "institution": "GUS",
+    "period": "2021-09",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 1.1,
+    "cpi_yoy_pct": 6.8,
+    "institution": "GUS",
+    "period": "2021-10",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 1.0,
+    "cpi_yoy_pct": 7.8,
+    "institution": "GUS",
+    "period": "2021-11",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.9,
+    "cpi_yoy_pct": 8.6,
+    "institution": "GUS",
+    "period": "2021-12",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 1.9,
+    "cpi_yoy_pct": 9.4,
+    "institution": "GUS",
+    "period": "2022-01",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": -0.3,
+    "cpi_yoy_pct": 8.5,
+    "institution": "GUS",
+    "period": "2022-02",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 3.3,
+    "cpi_yoy_pct": 11.0,
+    "institution": "GUS",
+    "period": "2022-03",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 2.0,
+    "cpi_yoy_pct": 12.4,
+    "institution": "GUS",
+    "period": "2022-04",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 1.7,
+    "cpi_yoy_pct": 13.9,
+    "institution": "GUS",
+    "period": "2022-05",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 1.5,
+    "cpi_yoy_pct": 15.5,
+    "institution": "GUS",
+    "period": "2022-06",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.5,
+    "cpi_yoy_pct": 15.6,
+    "institution": "GUS",
+    "period": "2022-07",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.8,
+    "cpi_yoy_pct": 16.1,
+    "institution": "GUS",
+    "period": "2022-08",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 1.6,
+    "cpi_yoy_pct": 17.2,
+    "institution": "GUS",
+    "period": "2022-09",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 1.8,
+    "cpi_yoy_pct": 17.9,
+    "institution": "GUS",
+    "period": "2022-10",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.7,
+    "cpi_yoy_pct": 17.5,
+    "institution": "GUS",
+    "period": "2022-11",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.1,
+    "cpi_yoy_pct": 16.6,
+    "institution": "GUS",
+    "period": "2022-12",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 2.5,
+    "cpi_yoy_pct": 16.6,
+    "institution": "GUS",
+    "period": "2023-01",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 1.2,
+    "cpi_yoy_pct": 18.4,
+    "institution": "GUS",
+    "period": "2023-02",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 1.1,
+    "cpi_yoy_pct": 16.1,
+    "institution": "GUS",
+    "period": "2023-03",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.7,
+    "cpi_yoy_pct": 14.7,
+    "institution": "GUS",
+    "period": "2023-04",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.0,
+    "cpi_yoy_pct": 13.0,
+    "institution": "GUS",
+    "period": "2023-05",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.0,
+    "cpi_yoy_pct": 11.5,
+    "institution": "GUS",
+    "period": "2023-06",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": -0.2,
+    "cpi_yoy_pct": 10.8,
+    "institution": "GUS",
+    "period": "2023-07",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.0,
+    "cpi_yoy_pct": 10.1,
+    "institution": "GUS",
+    "period": "2023-08",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": -0.4,
+    "cpi_yoy_pct": 8.2,
+    "institution": "GUS",
+    "period": "2023-09",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.3,
+    "cpi_yoy_pct": 6.6,
+    "institution": "GUS",
+    "period": "2023-10",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.7,
+    "cpi_yoy_pct": 6.6,
+    "institution": "GUS",
+    "period": "2023-11",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.1,
+    "cpi_yoy_pct": 6.2,
+    "institution": "GUS",
+    "period": "2023-12",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.4,
+    "cpi_yoy_pct": 3.7,
+    "institution": "GUS",
+    "period": "2024-01",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.3,
+    "cpi_yoy_pct": 2.8,
+    "institution": "GUS",
+    "period": "2024-02",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.2,
+    "cpi_yoy_pct": 2.0,
+    "institution": "GUS",
+    "period": "2024-03",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 1.1,
+    "cpi_yoy_pct": 2.4,
+    "institution": "GUS",
+    "period": "2024-04",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.1,
+    "cpi_yoy_pct": 2.5,
+    "institution": "GUS",
+    "period": "2024-05",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.1,
+    "cpi_yoy_pct": 2.6,
+    "institution": "GUS",
+    "period": "2024-06",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 1.4,
+    "cpi_yoy_pct": 4.2,
+    "institution": "GUS",
+    "period": "2024-07",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.1,
+    "cpi_yoy_pct": 4.3,
+    "institution": "GUS",
+    "period": "2024-08",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.1,
+    "cpi_yoy_pct": 4.9,
+    "institution": "GUS",
+    "period": "2024-09",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.3,
+    "cpi_yoy_pct": 5.0,
+    "institution": "GUS",
+    "period": "2024-10",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.5,
+    "cpi_yoy_pct": 4.7,
+    "institution": "GUS",
+    "period": "2024-11",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.0,
+    "cpi_yoy_pct": 4.7,
+    "institution": "GUS",
+    "period": "2024-12",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 1.0,
+    "cpi_yoy_pct": 4.9,
+    "institution": "GUS",
+    "period": "2025-01",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.3,
+    "cpi_yoy_pct": 4.9,
+    "institution": "GUS",
+    "period": "2025-02",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.2,
+    "cpi_yoy_pct": 4.9,
+    "institution": "GUS",
+    "period": "2025-03",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.4,
+    "cpi_yoy_pct": 4.3,
+    "institution": "GUS",
+    "period": "2025-04",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": -0.2,
+    "cpi_yoy_pct": 4.0,
+    "institution": "GUS",
+    "period": "2025-05",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.1,
+    "cpi_yoy_pct": 4.1,
+    "institution": "GUS",
+    "period": "2025-06",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.3,
+    "cpi_yoy_pct": 3.1,
+    "institution": "GUS",
+    "period": "2025-07",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.0,
+    "cpi_yoy_pct": 2.9,
+    "institution": "GUS",
+    "period": "2025-08",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.0,
+    "cpi_yoy_pct": 2.9,
+    "institution": "GUS",
+    "period": "2025-09",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.1,
+    "cpi_yoy_pct": 2.8,
+    "institution": "GUS",
+    "period": "2025-10",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.1,
+    "cpi_yoy_pct": 2.5,
+    "institution": "GUS",
+    "period": "2025-11",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.0,
+    "cpi_yoy_pct": 2.4,
+    "institution": "GUS",
+    "period": "2025-12",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.7,
+    "cpi_yoy_pct": 2.1,
+    "institution": "GUS",
+    "period": "2026-01",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.3,
+    "cpi_yoy_pct": 2.1,
+    "institution": "GUS",
+    "period": "2026-02",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 1.1,
+    "cpi_yoy_pct": 3.0,
+    "institution": "GUS",
+    "period": "2026-03",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.6,
+    "cpi_yoy_pct": 3.2,
+    "institution": "GUS",
+    "period": "2026-04",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": -0.3,
+    "cpi_yoy_pct": 3.1,
+    "institution": "GUS",
+    "period": "2026-05",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": -0.5,
+    "cpi_yoy_pct": 2.5,
+    "institution": "GUS",
+    "period": "2026-06",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.8,
+    "cpi_yoy_pct": 3.0,
+    "institution": "GUS",
+    "period": "2026-07",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.3,
+    "cpi_yoy_pct": 3.4,
+    "institution": "GUS",
+    "period": "2026-08",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": 0.7,
+    "cpi_yoy_pct": 4.1,
+    "institution": "GUS",
+    "period": "2026-09",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  },
+  {
+    "cpi_mom_pct": -0.4,
+    "cpi_yoy_pct": 3.5,
+    "institution": "GUS",
+    "period": "2026-10",
+    "release_type": "historical_table",
+    "source": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+  }
+]

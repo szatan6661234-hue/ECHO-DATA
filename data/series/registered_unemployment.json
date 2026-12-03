@@ -1,0 +1,776 @@
+[
+  {
+    "institution": "GUS",
+    "period": "2015-01",
+    "rate_pct": 11.9,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2015-02",
+    "rate_pct": 11.9,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2015-03",
+    "rate_pct": 11.5,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2015-04",
+    "rate_pct": 11.1,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2015-05",
+    "rate_pct": 10.7,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2015-06",
+    "rate_pct": 10.2,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2015-07",
+    "rate_pct": 10.0,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2015-08",
+    "rate_pct": 9.9,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2015-09",
+    "rate_pct": 9.7,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2015-10",
+    "rate_pct": 9.6,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2015-11",
+    "rate_pct": 9.6,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2015-12",
+    "rate_pct": 9.7,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2016-01",
+    "rate_pct": 10.2,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2016-02",
+    "rate_pct": 10.2,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2016-03",
+    "rate_pct": 9.9,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2016-04",
+    "rate_pct": 9.4,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2016-05",
+    "rate_pct": 9.1,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2016-06",
+    "rate_pct": 8.7,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2016-07",
+    "rate_pct": 8.5,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2016-08",
+    "rate_pct": 8.4,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2016-09",
+    "rate_pct": 8.3,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2016-10",
+    "rate_pct": 8.2,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2016-11",
+    "rate_pct": 8.2,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2016-12",
+    "rate_pct": 8.2,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2017-01",
+    "rate_pct": 8.5,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2017-02",
+    "rate_pct": 8.4,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2017-03",
+    "rate_pct": 8.0,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2017-04",
+    "rate_pct": 7.6,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2017-05",
+    "rate_pct": 7.3,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2017-06",
+    "rate_pct": 7.0,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2017-07",
+    "rate_pct": 7.0,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2017-08",
+    "rate_pct": 7.0,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2017-09",
+    "rate_pct": 6.8,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2017-10",
+    "rate_pct": 6.6,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2017-11",
+    "rate_pct": 6.5,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2017-12",
+    "rate_pct": 6.6,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2018-01",
+    "rate_pct": 6.8,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2018-02",
+    "rate_pct": 6.8,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2018-03",
+    "rate_pct": 6.6,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2018-04",
+    "rate_pct": 6.3,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2018-05",
+    "rate_pct": 6.1,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2018-06",
+    "rate_pct": 5.8,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2018-07",
+    "rate_pct": 5.8,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2018-08",
+    "rate_pct": 5.8,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2018-09",
+    "rate_pct": 5.7,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2018-10",
+    "rate_pct": 5.7,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2018-11",
+    "rate_pct": 5.7,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2018-12",
+    "rate_pct": 5.8,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2019-01",
+    "rate_pct": 6.1,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2019-02",
+    "rate_pct": 6.1,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2019-03",
+    "rate_pct": 5.9,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2019-04",
+    "rate_pct": 5.6,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2019-05",
+    "rate_pct": 5.4,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2019-06",
+    "rate_pct": 5.3,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2019-07",
+    "rate_pct": 5.2,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2019-08",
+    "rate_pct": 5.2,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2019-09",
+    "rate_pct": 5.1,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2019-10",
+    "rate_pct": 5.0,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2019-11",
+    "rate_pct": 5.1,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2019-12",
+    "rate_pct": 5.2,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2020-01",
+    "rate_pct": 5.5,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2020-02",
+    "rate_pct": 5.5,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2020-03",
+    "rate_pct": 5.4,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2020-04",
+    "rate_pct": 5.8,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2020-05",
+    "rate_pct": 6.0,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2020-06",
+    "rate_pct": 6.1,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2020-07",
+    "rate_pct": 6.1,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2020-08",
+    "rate_pct": 6.1,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2020-09",
+    "rate_pct": 6.1,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2020-10",
+    "rate_pct": 6.1,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2020-11",
+    "rate_pct": 6.1,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2022-01",
+    "rate_pct": 5.9,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2022-02",
+    "rate_pct": 5.9,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2022-03",
+    "rate_pct": 5.8,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2022-04",
+    "rate_pct": 5.6,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2022-05",
+    "rate_pct": 5.4,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2022-06",
+    "rate_pct": 5.2,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2022-07",
+    "rate_pct": 5.2,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2022-08",
+    "rate_pct": 5.2,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2022-09",
+    "rate_pct": 5.1,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2022-10",
+    "rate_pct": 5.1,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2022-11",
+    "rate_pct": 5.1,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2022-12",
+    "rate_pct": 5.2,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2023-01",
+    "rate_pct": 5.5,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2023-02",
+    "rate_pct": 5.6,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2023-03",
+    "rate_pct": 5.4,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2023-04",
+    "rate_pct": 5.3,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2023-05",
+    "rate_pct": 5.1,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2023-06",
+    "rate_pct": 5.1,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2023-07",
+    "rate_pct": 5.0,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2023-08",
+    "rate_pct": 5.0,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2023-09",
+    "rate_pct": 5.0,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2023-10",
+    "rate_pct": 5.0,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2023-11",
+    "rate_pct": 5.0,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2023-12",
+    "rate_pct": 5.1,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2024-01",
+    "rate_pct": 5.4,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2024-02",
+    "rate_pct": 5.4,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2024-03",
+    "rate_pct": 5.3,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2024-04",
+    "rate_pct": 5.1,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2024-05",
+    "rate_pct": 5.0,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2024-06",
+    "rate_pct": 4.9,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2024-07",
+    "rate_pct": 5.0,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2024-08",
+    "rate_pct": 5.0,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2024-09",
+    "rate_pct": 5.0,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2024-10",
+    "rate_pct": 4.9,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2024-11",
+    "rate_pct": 5.0,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2024-12",
+    "rate_pct": 5.1,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2025-01",
+    "rate_pct": 5.4,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2025-02",
+    "rate_pct": 5.5,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2025-03",
+    "rate_pct": 5.4,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2025-04",
+    "rate_pct": 5.2,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2025-05",
+    "rate_pct": 5.1,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2025-06",
+    "rate_pct": 5.1,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2025-07",
+    "rate_pct": 5.4,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2025-08",
+    "rate_pct": 5.5,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2025-09",
+    "rate_pct": 5.6,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2025-10",
+    "rate_pct": 5.6,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2025-11",
+    "rate_pct": 5.6,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2025-12",
+    "rate_pct": 5.7,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2026-01",
+    "rate_pct": 6.0,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2026-02",
+    "rate_pct": 6.1,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2026-03",
+    "rate_pct": 6.1,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2026-04",
+    "rate_pct": 6.0,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2026-05",
+    "rate_pct": 5.9,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2026-06",
+    "rate_pct": 5.8,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2026-07",
+    "rate_pct": 5.8,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2026-08",
+    "rate_pct": 5.8,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2026-09",
+    "rate_pct": 5.8,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2026-10",
+    "rate_pct": 5.8,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  }
+]

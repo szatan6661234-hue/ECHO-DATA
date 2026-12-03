@@ -1,0 +1,38 @@
+[
+  {
+    "institution": "GUS",
+    "median_gross_pln": 7138.25,
+    "period": "2025-06",
+    "source": "https://publikacje.new.stat.gov.pl/portal-publikacje/rozklad-wynagrodzen-w-gospodarce-narodowej-w-czerwcu-2025-r"
+  },
+  {
+    "institution": "GUS",
+    "median_gross_pln": 7280.0,
+    "period": "2025-08",
+    "source": "https://publikacje.new.stat.gov.pl/portal-publikacje/rozklad-wynagrodzen-w-gospodarce-narodowej-w-sierpniu-2025-r"
+  },
+  {
+    "institution": "GUS",
+    "median_gross_pln": 7530.45,
+    "period": "2026-03",
+    "source": "https://publikacje.new.stat.gov.pl/portal-publikacje/rozklad-wynagrodzen-w-gospodarce-narodowej-w-marcu-2026-r"
+  },
+  {
+    "institution": "GUS",
+    "median_gross_pln": 7695.0,
+    "period": "2026-04",
+    "source": "https://publikacje.new.stat.gov.pl/portal-publikacje/rozklad-wynagrodzen-w-gospodarce-narodowej-w-kwietniu-2026-r"
+  },
+  {
+    "institution": "GUS",
+    "median_gross_pln": 7550.32,
+    "period": "2026-05",
+    "source": "https://publikacje.new.stat.gov.pl/portal-publikacje/rozklad-wynagrodzen-w-gospodarce-narodowej-w-maju-2026-r"
+  },
+  {
+    "institution": "GUS",
+    "median_gross_pln": 7574.76,
+    "period": "2026-06",
+    "source": "https://publikacje.new.stat.gov.pl/portal-publikacje/rozklad-wynagrodzen-w-gospodarce-narodowej-w-czerwcu-2026-r"
+  }
+]
