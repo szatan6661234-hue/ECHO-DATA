@@ -78,5 +78,16 @@ class CollectTests(unittest.TestCase):
         self.assertEqual(row["difference_pln"], 2768.76)
 
 
+
+    def test_eia_brent_week_dates_and_missing_values(self):
+        from datetime import date
+        from unittest.mock import patch
+        from bs4 import BeautifulSoup
+        sample = "<table><tr><td>2025 Dec-29 to Jan- 2</td><td>63.10</td><td>62.30</td><td>61.35</td><td></td><td>61.98</td></tr><tr><td>2026 Nov-30 to Dec- 4</td><td>99.13</td><td>98.28</td><td></td><td>NA</td><td>101.00</td></tr></table>"
+        with patch.object(collect,"TODAY",date(2026,12,3)):
+            rows = collect.parse_eia_brent(BeautifulSoup(sample,"html.parser"))
+        self.assertEqual([r["period"] for r in rows],["2025-12-29","2025-12-30","2025-12-31","2026-01-02","2026-11-30","2026-12-01"])
+        self.assertEqual(rows[-1]["usd_per_barrel"],98.28)
+
 if __name__ == "__main__":
     unittest.main()

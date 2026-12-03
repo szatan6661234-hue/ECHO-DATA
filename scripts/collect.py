@@ -679,20 +679,67 @@ def nbp_rate_rows():
     return history
 
 
+EIA_BRENT = "https://www.eia.gov/dnav/pet/hist/rbrted.htm"
+
+
+def parse_eia_brent(soup):
+    rows = {}
+    months = {m.lower(): i for i,m in enumerate(
+        ("Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"),1)}
+    for tr in soup.find_all("tr"):
+        cells = tr.find_all(["td","th"], recursive=False)
+        if len(cells) < 6:
+            continue
+        label = " ".join(cells[0].get_text(" ",strip=True).split())
+        match = re.fullmatch(r"(\d{4})\s+([A-Za-z]{3})\s*-\s*(\d{1,2})\s+to\s+([A-Za-z]{3})\s*-\s*(\d{1,2})", label)
+        if not match:
+            continue
+        y,month,day,endmonth,endday = match.groups()
+        if month.lower() not in months or endmonth.lower() not in months:
+            continue
+        monday = date(int(y),months[month.lower()],int(day))
+        friday = monday + timedelta(days=4)
+        if monday.weekday()!=0 or friday.month!=months[endmonth.lower()] or friday.day!=int(endday):
+            continue
+        for offset,cell in enumerate(cells[1:6]):
+            p = monday + timedelta(days=offset)
+            v = number(cell.get_text(" ",strip=True))
+            if p <= TODAY and v is not None and 0 < v < 1000:
+                rows[p.isoformat()] = {"period":p.isoformat(),"usd_per_barrel":float(v),
+                                       "institution":"EIA","source":EIA_BRENT,
+                                       "benchmark":"Europe Brent spot FOB"}
+    return [rows[p] for p in sorted(rows)][-370:]
+
+
 def brent_rows():
     import csv
-    body, _ = get(BRENT)
-    rows = []
-    for row in csv.DictReader(body.decode("utf-8-sig").splitlines()):
-        p = date.fromisoformat(row.get("observation_date") or row["DATE"])
-        v = number(row.get("DCOILBRENTEU"))
-        if p <= TODAY and v is not None and 0 < v < 1000:
-            rows.append({"period": p.isoformat(), "usd_per_barrel": float(v),
-                         "institution": "EIA / FRED", "source": BRENT_SOURCE,
-                         "benchmark": "Europe Brent spot FOB"})
-    if len(rows) < 2:
-        raise ValueError("Insufficient Brent observations")
-    return rows[-370:]
+    errors = []
+    saved = read_json(DATA / "series" / "brent_oil.json", [])
+    for source in (EIA_BRENT, BRENT_SOURCE):
+        try:
+            if source == EIA_BRENT:
+                soup, _ = html(source)
+                rows = parse_eia_brent(soup)
+            else:
+                start = (TODAY-timedelta(days=45)).isoformat()
+                body, _ = get(BRENT+"&cosd="+start)
+                rows = []
+                for row in csv.DictReader(body.decode("utf-8-sig").splitlines()):
+                    p = date.fromisoformat(row.get("observation_date") or row["DATE"])
+                    v = number(row.get("DCOILBRENTEU"))
+                    if p <= TODAY and v is not None and 0 < v < 1000:
+                        rows.append({"period":p.isoformat(),"usd_per_barrel":float(v),
+                                     "institution":"EIA / FRED","source":BRENT_SOURCE,
+                                     "benchmark":"Europe Brent spot FOB"})
+                rows.sort(key=lambda r:r["period"])
+            if len(rows)<2 or len({r["period"] for r in rows})<2:
+                raise ValueError("Insufficient Brent observations")
+            if saved and rows[-1]["period"]<saved[-1]["period"]:
+                raise ValueError("Source older than stored Brent observation")
+            return rows
+        except Exception as exc:
+            errors.append(source+": "+str(exc))
+    raise ValueError("; ".join(errors))
 
 
 def add_market_metrics(latest):

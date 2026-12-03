@@ -6,9 +6,9 @@
       "ok": true
     },
     "brent_oil": {
-      "error": "The read operation timed out",
-      "latest_period": null,
-      "ok": false
+      "ok": true,
+      "latest_period": "2026-12-01",
+      "method": "manually verified EIA release 2026-12-02; automated collector pending test"
     },
     "cpi": {
       "latest_period": "2026-10",
