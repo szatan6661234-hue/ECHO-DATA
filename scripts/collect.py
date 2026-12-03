@@ -318,9 +318,112 @@ def change(series, field, months):
     return round(latest[field] - prior[field], 4)
 
 
+
+REGIONS = dict(zip(
+    ("dolnoslaskie", "kujawsko-pomorskie", "lubelskie", "lubuskie",
+     "lodzkie", "malopolskie", "mazowieckie", "opolskie", "podkarpackie",
+     "podlaskie", "pomorskie", "slaskie", "swietokrzyskie",
+     "warminsko-mazurskie", "wielkopolskie", "zachodniopomorskie"),
+    ("02", "04", "06", "08", "10", "12", "14", "16", "18",
+     "20", "22", "24", "26", "28", "30", "32")))
+MONTH_NOM = ["styczen", "luty", "marzec", "kwiecien", "maj", "czerwiec",
+             "lipiec", "sierpien", "wrzesien", "pazdziernik", "listopad", "grudzien"]
+REGION_URL = "https://ssgk.stat.gov.pl/Rynek_pracy.html"
+FLASH_INDEX = "https://new.stat.gov.pl/aktualnosci/biezace-informacje-o-inflacji"
+
+
+def parse_flash(text, p):
+    y, m = map(int, p.split("-"))
+    t = norm(text)
+    pattern = (r"wedlug szybkiego szacunku\s+w(?:e)? " + MONTHS[m-1]
+               + r" " + str(y) + r" r\.\s+(?:wzrosly|spadly|nie zmienily sie)"
+               + r"[^.]*?\(wskaznik cen\s+(\d+[,.]\d+|\d+)\)"
+               + r".{0,180}?w porownaniu z poprzednim miesiacem"
+               + r".{0,130}?\(wskaznik cen\s+(\d+[,.]\d+|\d+)\)")
+    match = re.search(pattern, t)
+    if not match:
+        raise ValueError(f"Flash CPI: paired index values for {p} not found")
+    values = [number(x) for x in match.groups()]
+    if any(v is None or not 50 <= v <= 200 for v in values):
+        raise ValueError("Flash CPI outside validation range")
+    return {"period": p, "cpi_yoy_pct": float(values[0]-100),
+            "cpi_mom_pct": float(values[1]-100), "release_type": "flash_estimate",
+            "institution": "GUS"}
+
+
+def flash_rows():
+    current = TODAY.strftime("%Y-%m")
+    rows = []
+    errors = []
+    for p in (current, previous(current), previous(current, 2)):
+        y, m = map(int, p.split("-"))
+        preposition = "we" if m == 9 else "w"
+        slug = f"szybki-szacunek-wskaznika-cen-towarow-i-uslug-konsumpcyjnych-{preposition}-{MONTHS[m-1]}-{y}-r"
+        url = GUS_PUBLICATIONS + slug
+        try:
+            soup, source = html(url)
+            row = parse_flash(soup.get_text(" ", strip=True), p)
+            rows.append(dict(row, source=source))
+        except (HTTPError, ValueError, OSError) as exc:
+            errors.append(f"{p}: {exc}")
+    if not rows:
+        raise ValueError("Flash CPI: " + "; ".join(errors))
+    return rows
+
+
+def parse_regions(tables):
+    for rows in tables:
+        header = norm(" ".join(str(x or "") for row in rows[:4] for x in row))
+        p = None
+        for m, month in enumerate(MONTH_NOM, 1):
+            match = re.search(r"\b" + month + r"\s+(20\d{2})\b", header)
+            if match:
+                p = period(int(match.group(1)), m)
+                break
+        if not p or "zmiana r/r" not in header:
+            continue
+        if p > TODAY.strftime("%Y-%m"):
+            continue
+        regions = {}
+        poland = None
+        for row in rows:
+            if len(row) < 3:
+                continue
+            name = norm(row[0])
+            rate, trend = number(row[1]), number(row[2])
+            if name not in REGIONS and name != "polska":
+                continue
+            if rate is None or trend is None or not 0 <= rate <= 40 or abs(trend) > 20:
+                raise ValueError(f"Invalid regional unemployment row: {name}")
+            if name == "polska":
+                poland = float(rate)
+            else:
+                code = REGIONS[name]
+                if code in regions:
+                    raise ValueError(f"Duplicate regional code: {code}")
+                regions[code] = {"teryt": code, "name": str(row[0]).strip(),
+                                 "rate_pct": float(rate), "change_yoy_pp": float(trend)}
+        if len(regions) == 16 and poland is not None:
+            return {"period": p, "national_rate_pct": poland,
+                    "regions": regions, "institution": "GUS"}
+    raise ValueError("Regional table: all 16 voivodeships and period not found")
+
+
+def region_rows():
+    soup, source = html(REGION_URL)
+    row = parse_regions(html_tables(soup))
+    # Cross-check the national figure with the independent GUS historical table.
+    national = read_json(DATA / "series" / "registered_unemployment.json", [])
+    same = next((r for r in national if r["period"] == row["period"]), None)
+    if same is None or abs(same["rate_pct"] - row["national_rate_pct"]) > 0.0001:
+        raise ValueError("Regional table: national rate/period not confirmed in national series")
+    return [dict(row, source=source)]
+
+
 def run():
     collectors = {"cpi": cpi_rows, "registered_unemployment": unemployment_rows,
-                  "median_wage": median_rows, "nbp_fx": fx_rows}
+                  "median_wage": median_rows, "nbp_fx": fx_rows,
+                  "cpi_flash": flash_rows, "registered_unemployment_regions": region_rows}
     latest = {"schema_version": 1, "series": {}}
     status = {}
     for name, collector in collectors.items():
@@ -346,6 +449,18 @@ def run():
             item["change_mom_pln"] = change(rows, "median_gross_pln", 1)
             item["change_yoy_pln"] = change(rows, "median_gross_pln", 12)
         latest["series"][name] = item
+    final = latest["series"].get("cpi")
+    flash = latest["series"].get("cpi_flash")
+    chosen = flash if flash and (not final or flash["period"] > final["period"]) else final
+    if chosen:
+        current_cpi = dict(chosen)
+        history = read_json(DATA / "series" / "cpi.json", [])
+        prior = next((r for r in history if r["period"] == previous(chosen["period"])), None)
+        current_cpi["yoy_change_mom_pp"] = round(chosen["cpi_yoy_pct"] - prior["cpi_yoy_pct"], 4) if prior else None
+        current_cpi["collection_ok"] = bool(status["cpi"]["ok"] and status["cpi_flash"]["ok"])
+        latest["series"]["cpi_current"] = current_cpi
+    else:
+        latest["series"]["cpi_current"] = None
     write_json(DATA / "latest.json", latest)
     write_json(DATA / "status.json", {"checked_utc_date": datetime.now(timezone.utc).date().isoformat(),
                                      "sources": status})
