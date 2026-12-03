@@ -459,9 +459,18 @@ def parse_bael(text, source):
     calculated = round(unemployed / active * 100, 1)
     if rate is not None and abs(rate - calculated) > 0.1:
         raise ValueError("BAEL rate inconsistent with counts")
-    share = bael_value(t, r"(?:osoby długotrwale bezrobotne|osoby dlugotrwale bezrobotne|przybylo osob dlugotrwale bezrobotnych|osob dlugotrwale bezrobotnych).{0,230}?stanowil[ay]\s+" + BAEL_NUM + r"\s*%\s*ogolu bezrobotnych")
+    # GUS changes sentence order and sometimes inserts "one" after "stanowiły".
+    # Require the denominator explicitly; do not capture another percentage.
+    share = bael_value(t, r"dlugotrwal[ei] bezrobotn[^.]{0,230}?stanowil[ay]\s+(?:one\s+)?" + BAEL_NUM + r"\s*%\s*ogolu bezrobotnych")
     if share is None:
-        share = bael_value(t, r"dlugotrwale bezrobotn.{0,180}?stanowil[ay]\s+" + BAEL_NUM + r"\s*%")
+        share = bael_value(t, r"(?:odsetek|udzial)\s+(?:osob\s+)?dlugotrwal[ei] bezrobotn[^.]{0,150}?(?:wyniosl|wynosil|do)\s+" + BAEL_NUM + r"\s*%")
+    # Prefer the source's explicit annual comparison when an archived edition is unavailable.
+    annual = None
+    comparison = re.search(r"stopa bezrobocia wedlug bael w.{0,100}?(?:uksztaltowala sie na poziomie|wyniosla)\s+" + BAEL_NUM + r"\s*%[^.]{0,110}?\bo\s+" + BAEL_NUM + r"\s*p\.\s*(?:proc\.?|p\.)\s*(wyzsza|nizsza)\s+niz\s+(?:rok wczesniej|przed rokiem|w analogicznym okresie)", t)
+    if comparison:
+        n = number(comparison.group(2))
+        if n is not None and 0 <= n <= 10:
+            annual = float(n) * (1 if comparison.group(3) == "wyzsza" else -1)
     mean = bael_value(t, r"(?:przecietny czas poszukiwania pracy|czas poszukiwania pracy).{0,140}?\bdo\s+" + BAEL_NUM + r"\s*miesiac")
     if mean is None:
         mean = bael_value(t, r"przecietny czas poszukiwania pracy.{0,70}?wyniosl\s+" + BAEL_NUM + r"\s*miesiac")
@@ -472,6 +481,7 @@ def parse_bael(text, source):
     return {"period": p, "institution": "GUS", "source": source,
             "rate_pct": rate if rate is not None else calculated,
             "rate_method": "published" if rate is not None else "calculated_from_rounded_counts",
+            "change_yoy_pp": annual,
             "unemployed_count": int(round(unemployed * 1000)),
             "labour_force_count": int(round(active * 1000)),
             "long_term_share_pct": share,
@@ -536,7 +546,7 @@ def bael_rows():
     for i in range(1, 16):
         ym = previous(current, i)
         y, m = ym.split("-")
-        if int(m) in (2, 5, 8, 11):
+        if int(m) in (2, 3, 5, 6, 8, 9, 11, 12, 1):
             urls.append(BAEL_SSGK + f"{m}.{y}/Rynek_pracy_BAEL.html")
     rows = {}
     errors = []
@@ -561,7 +571,7 @@ def bael_rows():
     prior = f"{y if q>1 else y-1}-Q{q-1 if q>1 else 4}"
     annual = f"{y-1}-Q{q}"
     for key, p in (("change_qoq_pp",prior),("change_yoy_pp",annual)):
-        latest[key] = round(latest["rate_pct"]-rows[p]["rate_pct"],1) if p in rows else None
+        latest[key] = round(latest["rate_pct"]-rows[p]["rate_pct"],1) if p in rows else latest.get(key)
     return list(rows.values())
 
 
@@ -594,6 +604,14 @@ def run():
         elif name == "median_wage":
             item["change_mom_pln"] = change(rows, "median_gross_pln", 1)
             item["change_yoy_pln"] = change(rows, "median_gross_pln", 12)
+        if name == "bael":
+            required = ("long_term_share_pct", "long_term_unemployed_count", "working_age_population", "mean_search_months", "change_qoq_pp", "change_yoy_pp")
+            missing = [k for k in required if item.get(k) is None]
+            item["missing_fields"] = missing
+            if missing:
+                status[name]["missing_fields"] = missing
+                status[name]["ok"] = False
+                item["collection_ok"] = False
         latest["series"][name] = item
     final = latest["series"].get("cpi")
     flash = latest["series"].get("cpi_flash")
