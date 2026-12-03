@@ -17,6 +17,10 @@
       "latest_period": "2026-06",
       "ok": true
     },
+    "minimum_wage": {
+      "latest_period": "2026-12",
+      "ok": true
+    },
     "nbp_fx": {
       "latest_period": "2026-12-03",
       "ok": true
@@ -29,15 +33,9 @@
       "latest_period": "2026-10",
       "ok": true
     },
-    "minimum_wage": {
-      "ok": true,
-      "latest_period": "2026-12",
-      "method": "verified statutory schedule"
-    },
     "wage_relation": {
-      "ok": true,
       "latest_period": "2026-06",
-      "method": "calculated from archived GUS median and enacted minimum wage for identical month"
+      "ok": true
     }
   }
 }
