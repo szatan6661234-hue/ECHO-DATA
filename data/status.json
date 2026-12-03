@@ -5,6 +5,11 @@
       "latest_period": "2026-Q3",
       "ok": true
     },
+    "brent_oil": {
+      "error": "The read operation timed out",
+      "latest_period": null,
+      "ok": false
+    },
     "cpi": {
       "latest_period": "2026-10",
       "ok": true
@@ -23,6 +28,10 @@
     },
     "nbp_fx": {
       "latest_period": "2026-12-03",
+      "ok": true
+    },
+    "nbp_rates": {
+      "latest_period": "2026-03-05",
       "ok": true
     },
     "registered_unemployment": {

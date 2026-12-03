@@ -25,6 +25,7 @@
       "working_age_population": 20583000,
       "working_age_source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/pracujacy-bezrobotni-bierni-zawodowo-wg-bael/pracujacy-bezrobotni-i-bierni-zawodowo-wyniki-wstepne-badania-aktywnosci-ekonomicznej-ludnosci-w-3-kwartale-2026-r-,12,70.html"
     },
+    "brent_oil": null,
     "cpi": {
       "collection_ok": true,
       "cpi_mom_pct": -0.4,
@@ -221,9 +222,14 @@
       "source": "https://eli.gov.pl/eli/DU/2025/1242"
     },
     "nbp_fx": {
+      "change_pln": {
+        "EUR": 0.0098,
+        "USD": 0.0194
+      },
       "collection_ok": true,
       "institution": "NBP",
       "period": "2026-12-03",
+      "previous_period": "2026-12-02",
       "rates_pln": {
         "AUD": 2.7187,
         "BRL": 0.7333,
@@ -258,8 +264,201 @@
         "XDR": 5.4749,
         "ZAR": 0.2364
       },
-      "source": "https://api.nbp.pl/api/exchangerates/tables/a/?format=json",
+      "source": "https://api.nbp.pl/api/exchangerates/tables/a/last/2/?format=json",
       "table_no": "235/A/NBP/2026"
+    },
+    "nbp_rates": {
+      "change_yoy_pp": -0.5,
+      "collection_ok": true,
+      "cpi_period": "2026-11",
+      "history_monthly": [
+        {
+          "cpi_yoy_pct": 6.2,
+          "period": "2023-12",
+          "reference_rate_pct": 5.75
+        },
+        {
+          "cpi_yoy_pct": 3.7,
+          "period": "2024-01",
+          "reference_rate_pct": 5.75
+        },
+        {
+          "cpi_yoy_pct": 2.8,
+          "period": "2024-02",
+          "reference_rate_pct": 5.75
+        },
+        {
+          "cpi_yoy_pct": 2.0,
+          "period": "2024-03",
+          "reference_rate_pct": 5.75
+        },
+        {
+          "cpi_yoy_pct": 2.4,
+          "period": "2024-04",
+          "reference_rate_pct": 5.75
+        },
+        {
+          "cpi_yoy_pct": 2.5,
+          "period": "2024-05",
+          "reference_rate_pct": 5.75
+        },
+        {
+          "cpi_yoy_pct": 2.6,
+          "period": "2024-06",
+          "reference_rate_pct": 5.75
+        },
+        {
+          "cpi_yoy_pct": 4.2,
+          "period": "2024-07",
+          "reference_rate_pct": 5.75
+        },
+        {
+          "cpi_yoy_pct": 4.3,
+          "period": "2024-08",
+          "reference_rate_pct": 5.75
+        },
+        {
+          "cpi_yoy_pct": 4.9,
+          "period": "2024-09",
+          "reference_rate_pct": 5.75
+        },
+        {
+          "cpi_yoy_pct": 5.0,
+          "period": "2024-10",
+          "reference_rate_pct": 5.75
+        },
+        {
+          "cpi_yoy_pct": 4.7,
+          "period": "2024-11",
+          "reference_rate_pct": 5.75
+        },
+        {
+          "cpi_yoy_pct": 4.7,
+          "period": "2024-12",
+          "reference_rate_pct": 5.75
+        },
+        {
+          "cpi_yoy_pct": 4.9,
+          "period": "2025-01",
+          "reference_rate_pct": 5.75
+        },
+        {
+          "cpi_yoy_pct": 4.9,
+          "period": "2025-02",
+          "reference_rate_pct": 5.75
+        },
+        {
+          "cpi_yoy_pct": 4.9,
+          "period": "2025-03",
+          "reference_rate_pct": 5.75
+        },
+        {
+          "cpi_yoy_pct": 4.3,
+          "period": "2025-04",
+          "reference_rate_pct": 5.75
+        },
+        {
+          "cpi_yoy_pct": 4.0,
+          "period": "2025-05",
+          "reference_rate_pct": 5.25
+        },
+        {
+          "cpi_yoy_pct": 4.1,
+          "period": "2025-06",
+          "reference_rate_pct": 5.25
+        },
+        {
+          "cpi_yoy_pct": 3.1,
+          "period": "2025-07",
+          "reference_rate_pct": 5.0
+        },
+        {
+          "cpi_yoy_pct": 2.9,
+          "period": "2025-08",
+          "reference_rate_pct": 5.0
+        },
+        {
+          "cpi_yoy_pct": 2.9,
+          "period": "2025-09",
+          "reference_rate_pct": 4.75
+        },
+        {
+          "cpi_yoy_pct": 2.8,
+          "period": "2025-10",
+          "reference_rate_pct": 4.5
+        },
+        {
+          "cpi_yoy_pct": 2.5,
+          "period": "2025-11",
+          "reference_rate_pct": 4.25
+        },
+        {
+          "cpi_yoy_pct": 2.4,
+          "period": "2025-12",
+          "reference_rate_pct": 4.0
+        },
+        {
+          "cpi_yoy_pct": 2.1,
+          "period": "2026-01",
+          "reference_rate_pct": 4.0
+        },
+        {
+          "cpi_yoy_pct": 2.1,
+          "period": "2026-02",
+          "reference_rate_pct": 4.0
+        },
+        {
+          "cpi_yoy_pct": 3.0,
+          "period": "2026-03",
+          "reference_rate_pct": 3.75
+        },
+        {
+          "cpi_yoy_pct": 3.2,
+          "period": "2026-04",
+          "reference_rate_pct": 3.75
+        },
+        {
+          "cpi_yoy_pct": 3.1,
+          "period": "2026-05",
+          "reference_rate_pct": 3.75
+        },
+        {
+          "cpi_yoy_pct": 2.5,
+          "period": "2026-06",
+          "reference_rate_pct": 3.75
+        },
+        {
+          "cpi_yoy_pct": 3.0,
+          "period": "2026-07",
+          "reference_rate_pct": 3.75
+        },
+        {
+          "cpi_yoy_pct": 3.4,
+          "period": "2026-08",
+          "reference_rate_pct": 3.75
+        },
+        {
+          "cpi_yoy_pct": 4.1,
+          "period": "2026-09",
+          "reference_rate_pct": 3.75
+        },
+        {
+          "cpi_yoy_pct": 3.5,
+          "period": "2026-10",
+          "reference_rate_pct": 3.75
+        },
+        {
+          "cpi_yoy_pct": 3.1,
+          "period": "2026-11",
+          "reference_rate_pct": 3.75
+        }
+      ],
+      "institution": "NBP",
+      "last_change_pp": -0.25,
+      "period": "2026-03-05",
+      "real_rate_approx_pct": 0.65,
+      "reference_rate_pct": 3.75,
+      "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
     },
     "registered_unemployment": {
       "change_mom_pp": 0.0,

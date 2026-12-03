@@ -1,0 +1,578 @@
+[
+  {
+    "institution": "NBP",
+    "period": "1998-02-26",
+    "reference_rate_pct": 24.0,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "1998-04-23",
+    "reference_rate_pct": 23.0,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "1998-05-21",
+    "reference_rate_pct": 21.5,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "1998-07-17",
+    "reference_rate_pct": 19.0,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "1998-09-10",
+    "reference_rate_pct": 18.0,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "1998-10-29",
+    "reference_rate_pct": 17.0,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "1998-12-10",
+    "reference_rate_pct": 15.5,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "1999-01-21",
+    "reference_rate_pct": 13.0,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "1999-09-23",
+    "reference_rate_pct": 14.0,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "1999-11-18",
+    "reference_rate_pct": 16.5,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2000-02-24",
+    "reference_rate_pct": 17.5,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2000-08-31",
+    "reference_rate_pct": 19.0,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2001-03-01",
+    "reference_rate_pct": 18.0,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2001-03-29",
+    "reference_rate_pct": 17.0,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2001-06-28",
+    "reference_rate_pct": 15.5,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2001-08-23",
+    "reference_rate_pct": 14.5,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2001-10-26",
+    "reference_rate_pct": 13.0,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2001-11-29",
+    "reference_rate_pct": 11.5,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2001-12-01",
+    "reference_rate_pct": 11.5,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2002-01-31",
+    "reference_rate_pct": 10.0,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2002-04-26",
+    "reference_rate_pct": 9.5,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2002-05-30",
+    "reference_rate_pct": 9.0,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2002-06-27",
+    "reference_rate_pct": 8.5,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2002-08-29",
+    "reference_rate_pct": 8.0,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2002-09-26",
+    "reference_rate_pct": 7.5,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2002-10-24",
+    "reference_rate_pct": 7.0,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2002-11-28",
+    "reference_rate_pct": 6.75,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2003-01-30",
+    "reference_rate_pct": 6.5,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2003-02-27",
+    "reference_rate_pct": 6.25,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2003-03-27",
+    "reference_rate_pct": 6.0,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2003-04-25",
+    "reference_rate_pct": 5.75,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2003-05-29",
+    "reference_rate_pct": 5.5,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2003-06-26",
+    "reference_rate_pct": 5.25,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2004-07-01",
+    "reference_rate_pct": 5.75,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2004-07-29",
+    "reference_rate_pct": 6.0,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2004-08-26",
+    "reference_rate_pct": 6.5,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2005-03-31",
+    "reference_rate_pct": 6.0,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2005-04-28",
+    "reference_rate_pct": 5.5,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2005-06-30",
+    "reference_rate_pct": 5.0,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2005-07-28",
+    "reference_rate_pct": 4.75,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2005-09-01",
+    "reference_rate_pct": 4.5,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2006-02-01",
+    "reference_rate_pct": 4.25,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2006-03-01",
+    "reference_rate_pct": 4.0,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2007-04-26",
+    "reference_rate_pct": 4.25,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2007-06-28",
+    "reference_rate_pct": 4.5,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2007-08-30",
+    "reference_rate_pct": 4.75,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2007-11-29",
+    "reference_rate_pct": 5.0,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2008-01-31",
+    "reference_rate_pct": 5.25,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2008-02-28",
+    "reference_rate_pct": 5.5,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2008-03-27",
+    "reference_rate_pct": 5.75,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2008-06-26",
+    "reference_rate_pct": 6.0,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2008-11-27",
+    "reference_rate_pct": 5.75,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2008-12-24",
+    "reference_rate_pct": 5.0,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2009-01-28",
+    "reference_rate_pct": 4.25,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2009-02-26",
+    "reference_rate_pct": 4.0,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2009-03-26",
+    "reference_rate_pct": 3.75,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2009-06-25",
+    "reference_rate_pct": 3.5,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2010-01-01",
+    "reference_rate_pct": 3.5,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2011-01-20",
+    "reference_rate_pct": 3.75,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2011-04-06",
+    "reference_rate_pct": 4.0,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2011-05-12",
+    "reference_rate_pct": 4.25,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2011-06-09",
+    "reference_rate_pct": 4.5,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2012-05-10",
+    "reference_rate_pct": 4.75,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2012-11-08",
+    "reference_rate_pct": 4.5,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2012-12-06",
+    "reference_rate_pct": 4.25,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2013-01-10",
+    "reference_rate_pct": 4.0,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2013-02-07",
+    "reference_rate_pct": 3.75,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2013-03-07",
+    "reference_rate_pct": 3.25,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2013-05-09",
+    "reference_rate_pct": 3.0,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2013-06-06",
+    "reference_rate_pct": 2.75,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2013-07-04",
+    "reference_rate_pct": 2.5,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2014-10-09",
+    "reference_rate_pct": 2.0,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2015-03-05",
+    "reference_rate_pct": 1.5,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2020-03-18",
+    "reference_rate_pct": 1.0,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2020-04-09",
+    "reference_rate_pct": 0.5,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2020-05-29",
+    "reference_rate_pct": 0.1,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2021-10-07",
+    "reference_rate_pct": 0.5,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2021-11-04",
+    "reference_rate_pct": 1.25,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2021-12-09",
+    "reference_rate_pct": 1.75,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2022-01-05",
+    "reference_rate_pct": 2.25,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2022-02-09",
+    "reference_rate_pct": 2.75,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2022-03-09",
+    "reference_rate_pct": 3.5,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2022-04-07",
+    "reference_rate_pct": 4.5,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2022-05-06",
+    "reference_rate_pct": 5.25,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2022-06-09",
+    "reference_rate_pct": 6.0,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2022-07-08",
+    "reference_rate_pct": 6.5,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2022-09-08",
+    "reference_rate_pct": 6.75,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2023-09-07",
+    "reference_rate_pct": 6.0,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2023-10-05",
+    "reference_rate_pct": 5.75,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2025-05-08",
+    "reference_rate_pct": 5.25,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2025-07-03",
+    "reference_rate_pct": 5.0,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2025-09-04",
+    "reference_rate_pct": 4.75,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2025-10-09",
+    "reference_rate_pct": 4.5,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2025-11-06",
+    "reference_rate_pct": 4.25,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2025-12-04",
+    "reference_rate_pct": 4.0,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  },
+  {
+    "institution": "NBP",
+    "period": "2026-03-05",
+    "reference_rate_pct": 3.75,
+    "source": "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+  }
+]
