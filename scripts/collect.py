@@ -7,7 +7,7 @@ import re
 import sys
 import time
 import unicodedata
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timezone, timedelta
 from decimal import Decimal
 from io import BytesIO
 from pathlib import Path
@@ -279,16 +279,21 @@ def median_rows():
 
 
 def fx_rows():
-    body, source = get(NBP)
-    table, = json.loads(body)
-    if table["table"] != "A":
-        raise ValueError("NBP returned a different table")
-    p = date.fromisoformat(table["effectiveDate"]).isoformat()
-    rates = {r["code"]: float(r["mid"]) for r in table["rates"]}
-    if not all(c in rates and rates[c] > 0 for c in ("EUR", "USD", "CHF", "GBP")):
-        raise ValueError("NBP rate missing")
-    return [{"period": p, "rates_pln": rates, "table_no": table["no"],
-             "institution": "NBP", "source": source}]
+    url = "https://api.nbp.pl/api/exchangerates/tables/a/last/2/?format=json"
+    body, source = get(url)
+    rows = []
+    for table in json.loads(body):
+        if table["table"] != "A":
+            raise ValueError("NBP returned a different table")
+        p = date.fromisoformat(table["effectiveDate"]).isoformat()
+        rates = {r["code"]: float(r["mid"]) for r in table["rates"]}
+        if not all(c in rates and rates[c] > 0 for c in ("EUR", "USD")):
+            raise ValueError("NBP rate missing")
+        rows.append({"period": p, "rates_pln": rates, "table_no": table["no"],
+                     "institution": "NBP", "source": source})
+    if len({r["period"] for r in rows}) != 2:
+        raise ValueError("Need two distinct NBP tables")
+    return rows
 
 
 def merge_series(name, incoming):
@@ -626,12 +631,121 @@ def wage_relation_rows():
     return rows
 
 
+
+NBP_RATE_NOW = "https://static.nbp.pl/dane/stopy/stopy_procentowe.xml"
+NBP_RATE_HISTORY = "https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml"
+BRENT = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU"
+BRENT_SOURCE = "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+
+
+def parse_nbp_reference(body, source):
+    from xml.etree import ElementTree as ET
+    root = ET.fromstring(body)
+    rows = {}
+    def visit(node, inherited_date=None, ref_context=False):
+        a = {norm(k): v for k,v in node.attrib.items()}
+        tag = norm(node.tag.split("}")[-1])
+        date_text = a.get("obowiazuje_od") or a.get("data") or a.get("date") or inherited_date
+        ref = ref_context or a.get("id") == "ref" or "referencyjn" in norm(a.get("nazwa")) or "referencyjn" in tag
+        value = a.get("ref") or a.get("referencyjna") or a.get("stopa_referencyjna")
+        if value is None and ref:
+            value = a.get("oprocentowanie") or a.get("wartosc") or a.get("value") or (node.text or "").strip()
+        if date_text and value:
+            try:
+                p = date.fromisoformat(date_text).isoformat()
+                v = number(value)
+                if v is not None and 0 <= v <= 40 and p <= TODAY.isoformat():
+                    rows[p] = {"period": p, "reference_rate_pct": float(v), "institution": "NBP", "source": source}
+            except ValueError:
+                pass
+        for child in node:
+            visit(child, date_text, ref)
+    visit(root)
+    if not rows:
+        raise ValueError("No reference rates recognized in NBP XML")
+    return list(rows.values())
+
+
+def nbp_rate_rows():
+    body, source = get(NBP_RATE_NOW)
+    current = sorted(parse_nbp_reference(body, source), key=lambda r:r["period"])[-1]
+    body, source = get(NBP_RATE_HISTORY)
+    history = parse_nbp_reference(body, source)
+    if len(history) < 3 or max(r["period"] for r in history) != current["period"]:
+        raise ValueError("NBP history/current coverage mismatch")
+    last = next(r for r in history if r["period"] == current["period"])
+    if last["reference_rate_pct"] != current["reference_rate_pct"]:
+        raise ValueError("NBP history/current value mismatch")
+    return history
+
+
+def brent_rows():
+    import csv
+    body, _ = get(BRENT)
+    rows = []
+    for row in csv.DictReader(body.decode("utf-8-sig").splitlines()):
+        p = date.fromisoformat(row.get("observation_date") or row["DATE"])
+        v = number(row.get("DCOILBRENTEU"))
+        if p <= TODAY and v is not None and 0 < v < 1000:
+            rows.append({"period": p.isoformat(), "usd_per_barrel": float(v),
+                         "institution": "EIA / FRED", "source": BRENT_SOURCE,
+                         "benchmark": "Europe Brent spot FOB"})
+    if len(rows) < 2:
+        raise ValueError("Insufficient Brent observations")
+    return rows[-370:]
+
+
+def add_market_metrics(latest):
+    series = latest["series"]
+    fx = series.get("nbp_fx")
+    if fx:
+        rows = read_json(DATA / "series" / "nbp_fx.json", [])
+        prev = rows[-2] if len(rows) >= 2 else None
+        fx["previous_period"] = prev["period"] if prev else None
+        fx["change_pln"] = {code: round(fx["rates_pln"][code]-prev["rates_pln"][code],4)
+                            for code in ("EUR","USD") if prev and code in prev["rates_pln"]}
+    oil = series.get("brent_oil")
+    if oil:
+        rows = read_json(DATA / "series" / "brent_oil.json", [])
+        prev = rows[-2] if len(rows) >= 2 else None
+        oil["previous_period"] = prev["period"] if prev else None
+        oil["change_usd"] = round(oil["usd_per_barrel"]-prev["usd_per_barrel"],2) if prev else None
+    r = series.get("nbp_rates")
+    if r:
+        history = read_json(DATA / "series" / "nbp_rates.json", [])
+        now = r["reference_rate_pct"]
+        prev = next((v for v in reversed(history[:-1]) if v["reference_rate_pct"] != now), None)
+        r["last_change_pp"] = round(now-prev["reference_rate_pct"],4) if prev else None
+        try:
+            year_ago = TODAY.replace(year=TODAY.year-1)
+        except ValueError:
+            year_ago = TODAY.replace(year=TODAY.year-1,day=28)
+        prior = next((v for v in reversed(history) if v["period"] <= year_ago.isoformat()),None)
+        r["change_yoy_pp"] = round(now-prior["reference_rate_pct"],4) if prior else None
+        cpi = series.get("cpi_current")
+        r["real_rate_approx_pct"] = round(now-cpi["cpi_yoy_pct"],4) if cpi else None
+        r["cpi_period"] = cpi["period"] if cpi else None
+        import calendar
+        cpis = read_json(DATA / "series" / "cpi.json", [])
+        if cpi:
+            cpis = [v for v in cpis if v["period"] != cpi["period"]] + [cpi]
+        points = []
+        for v in sorted(cpis,key=lambda v:v["period"])[-36:]:
+            y,m = map(int,v["period"].split("-"))
+            end = min(TODAY,date(y,m,calendar.monthrange(y,m)[1])).isoformat()
+            rate = next((h for h in reversed(history) if h["period"] <= end),None)
+            if rate:
+                points.append({"period": v["period"],"cpi_yoy_pct":v["cpi_yoy_pct"],"reference_rate_pct":rate["reference_rate_pct"]})
+        r["history_monthly"] = points
+
+
 def run():
     collectors = {"cpi": cpi_rows, "registered_unemployment": unemployment_rows,
                   "median_wage": median_rows, "nbp_fx": fx_rows,
                   "cpi_flash": flash_rows, "registered_unemployment_regions": region_rows,
                   "bael": bael_rows, "minimum_wage": minimum_wage_rows,
-                  "wage_relation": wage_relation_rows}
+                  "wage_relation": wage_relation_rows, "nbp_rates": nbp_rate_rows,
+                  "brent_oil": brent_rows}
     latest = {"schema_version": 1, "series": {}}
     status = {}
     for name, collector in collectors.items():
@@ -686,6 +800,7 @@ def run():
         latest["series"]["cpi_current"] = current_cpi
     else:
         latest["series"]["cpi_current"] = None
+    add_market_metrics(latest)
     write_json(DATA / "latest.json", latest)
     write_json(DATA / "status.json", {"checked_utc_date": datetime.now(timezone.utc).date().isoformat(),
                                      "sources": status})
