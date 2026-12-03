@@ -1,0 +1,356 @@
+"""ECHO-DATA: official data collectors, with period and provenance.
+
+Never substitute an estimate for a missing reading. Run from repository root.
+"""
+import json
+import re
+import sys
+import time
+import unicodedata
+from datetime import date, datetime, timezone
+from decimal import Decimal
+from io import BytesIO
+from pathlib import Path
+from urllib.parse import urljoin, urlsplit
+from urllib.request import Request, urlopen
+from urllib.error import HTTPError
+
+from bs4 import BeautifulSoup
+from openpyxl import load_workbook
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "data"
+TODAY = date.today()
+START_YEAR = 2015
+CPI_PAGE = "https://publikacje.new.stat.gov.pl/portal-publikacje/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-r"
+CPI_TABLE = "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/"
+GUS_PUBLICATIONS = "https://publikacje.new.stat.gov.pl/portal-publikacje/"
+UNEMPLOYMENT = "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-{},4,1.html"
+NBP = "https://api.nbp.pl/api/exchangerates/tables/a/?format=json"
+MONTHS = ["styczniu", "lutym", "marcu", "kwietniu", "maju", "czerwcu",
+          "lipcu", "sierpniu", "wrzesniu", "pazdzierniku", "listopadzie", "grudniu"]
+MAX_BYTES = 25 * 1024 * 1024
+
+
+def norm(s):
+    s = str(s or "").lower().replace("ł", "l")
+    return " ".join("".join(c for c in unicodedata.normalize("NFKD", s)
+                            if not unicodedata.combining(c)).split())
+
+
+def get(url):
+    if urlsplit(url).scheme != "https":
+        raise ValueError("HTTPS required")
+    req = Request(url, headers={"User-Agent": "ECHO-DATA/0.1 (public statistics collector)",
+                                "Accept": "*/*"})
+    for attempt in range(3):
+        try:
+            with urlopen(req, timeout=25) as response:
+                body = response.read(MAX_BYTES + 1)
+                if len(body) > MAX_BYTES:
+                    raise ValueError("response too large")
+                return body, response.url
+        except HTTPError as exc:
+            if exc.code in (403, 404) or attempt == 2:
+                raise
+        except OSError:
+            if attempt == 2:
+                raise
+        time.sleep(2 ** attempt)
+    raise RuntimeError("unreachable")
+
+
+def html(url):
+    body, resolved = get(url)
+    return BeautifulSoup(body, "html.parser"), resolved
+
+
+def write_json(path, obj):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    data = json.dumps(obj, ensure_ascii=False, indent=2, sort_keys=True, allow_nan=False) + "\n"
+    if path.exists() and path.read_text(encoding="utf-8") == data:
+        return
+    temp = path.with_suffix(".tmp")
+    temp.write_text(data, encoding="utf-8")
+    temp.replace(path)
+
+
+def read_json(path, default):
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else default
+
+
+def number(value):
+    if value is None or isinstance(value, bool):
+        return None
+    s = str(value).strip().replace("\u00a0", "").replace("\u202f", "").replace(" ", "")
+    s = s.replace(",", ".").rstrip("*")
+    if not re.fullmatch(r"[+-]?\d+(?:\.\d+)?", s):
+        return None
+    return Decimal(s)
+
+
+def year_index(row):
+    for i, cell in enumerate(row[:5]):
+        n = number(cell)
+        if n is not None and n == int(n) and 1982 <= n <= TODAY.year:
+            return i, int(n)
+    return None
+
+
+def period(year, month):
+    return f"{year:04d}-{month:02d}"
+
+
+def previous(p, months=1):
+    y, m = map(int, p.split("-"))
+    t = y * 12 + m - 1 - months
+    return period(t // 12, t % 12 + 1)
+
+
+def html_tables(soup):
+    for table in soup.find_all("table"):
+        yield [[c.get_text(" ", strip=True) for c in tr.find_all(["td", "th"], recursive=False)]
+               for tr in table.find_all("tr")]
+
+
+def cpi_section(text):
+    t = norm(text)
+    if "analogiczny miesiac poprzedniego roku" in t:
+        return "yoy"
+    if "poprzedni miesiac" in t or "miesiac poprzedni" in t:
+        return "mom"
+    if ("grudzien poprzedniego roku" in t or "analogiczny okres" in t
+            or "rok poprzedni" in t):
+        return "other"
+    return None
+
+
+def parse_cpi(tables):
+    out = {"yoy": {}, "mom": {}}
+    for rows in tables:
+        section = None
+        for row in rows:
+            found = cpi_section(" ".join(str(x or "") for x in row[:4]))
+            if found:
+                section = found
+            yi = year_index(row)
+            if section not in out or not yi:
+                continue
+            idx, y = yi
+            if y < START_YEAR or len(row) < idx + 13:
+                continue
+            for m, raw in enumerate(row[idx+1:idx+13], 1):
+                n = number(raw)
+                p = period(y, m)
+                if n is None or not 50 <= n <= 200 or p > TODAY.strftime("%Y-%m"):
+                    continue
+                v = float(n - 100)
+                if p in out[section] and out[section][p] != v:
+                    raise ValueError(f"Conflicting CPI {section} values for {p}")
+                out[section][p] = v
+    both = sorted(out["yoy"].keys() & out["mom"].keys())
+    if len(both) < 24:
+        raise ValueError("CPI: could not validate 24 paired monthly observations")
+    if both[-1] != max(out["yoy"]) or both[-1] != max(out["mom"]):
+        raise ValueError("CPI: newest period differs between bases")
+    return both, out
+
+
+def cpi_rows():
+    # The publication page is stable; never hard-code a month-specific file URL.
+    errors = []
+    try:
+        soup, page = html(CPI_PAGE)
+        links = []
+        for a in soup.find_all("a", href=True):
+            desc = norm(a.get_text(" ", strip=True) + " " + a["href"])
+            if "xlsx" in desc and "miesieczne wskazniki cen" in desc.replace("_", " "):
+                links.append(urljoin(page, a["href"]))
+        if not links:
+            raise ValueError("current CPI XLSX link not found")
+        body, actual = get(links[0])
+        wb = load_workbook(BytesIO(body), read_only=True, data_only=True)
+        tables = []
+        for ws in wb:
+            tables.append([[ws.title]] + [list(row) for row in ws.iter_rows(values_only=True)])
+        periods, values = parse_cpi(tables)
+        source = CPI_PAGE
+    except Exception as exc:
+        errors.append(str(exc))
+        soup, source = html(CPI_TABLE)
+        try:
+            periods, values = parse_cpi(html_tables(soup))
+        except Exception as second:
+            raise ValueError(f"CPI XLSX: {errors[0]}; HTML: {second}") from second
+    return [{"period": p, "cpi_yoy_pct": values["yoy"][p],
+             "cpi_mom_pct": values["mom"][p], "release_type": "historical_table",
+             "source": source, "institution": "GUS"} for p in periods]
+
+
+def parse_unemployment(tables):
+    records = {}
+    for rows in tables:
+        # Distinguish the monthly rate table from unrelated layout tables.
+        top = norm(" ".join(str(x or "") for row in rows[:8] for x in row))
+        if not (("styczen" in top and "grudzien" in top) or
+                ("rok/miesiac" in top and "xii" in top)):
+            continue
+        for row in rows:
+            yi = year_index(row)
+            if not yi:
+                continue
+            idx, y = yi
+            if y < START_YEAR or len(row) < idx + 13:
+                continue
+            for m, raw in enumerate(row[idx+1:idx+13], 1):
+                p = period(y, m)
+                n = number(raw)
+                if n is None or not 0 <= n <= 40 or p > TODAY.strftime("%Y-%m"):
+                    continue
+                v = float(n)
+                if p in records and records[p] != v:
+                    raise ValueError(f"Conflicting registered unemployment values: {p}")
+                records[p] = v
+    if len(records) < 24:
+        raise ValueError("Registered unemployment: monthly table not recognized")
+    return records
+
+
+def unemployment_rows():
+    errors = []
+    for year in (TODAY.year, TODAY.year-1):
+        try:
+            soup, source = html(UNEMPLOYMENT.format(year))
+            values = parse_unemployment(html_tables(soup))
+            return [{"period": p, "rate_pct": v, "institution": "GUS",
+                     "source": source} for p, v in sorted(values.items())]
+        except Exception as exc:
+            errors.append(str(exc))
+    raise RuntimeError("; ".join(errors))
+
+
+def median_from_text(text, p):
+    y, m = map(int, p.split("-"))
+    t = norm(text)
+    pattern = (r"mediana wynagrodzen w gospodarce narodowej w " + MONTHS[m-1]
+               + r" " + str(y) + r" (?:r\.|roku)\s+wyniosla\s+"
+               + r"(\d[\d ]*[,.]\d{2}|\d[\d ]*)\s*zl")
+    match = re.search(pattern, t)
+    if not match:
+        raise ValueError(f"Median: total for {p} not found")
+    amount = number(match.group(1))
+    if amount is None or not 1000 <= amount <= 50000:
+        raise ValueError("Median outside expected validation range")
+    return float(amount)
+
+
+def median_rows():
+    current = TODAY.strftime("%Y-%m")
+    existing = read_json(DATA / "series" / "median_wage.json", [])
+    candidates = [previous(current, i) for i in range(3, 10)]
+    # Include the matching month a year earlier on first collection.
+    candidates += [previous(p, 12) for p in candidates[:4]]
+    rows = []
+    existing_periods = {r["period"] for r in existing}
+    for p in candidates:
+        y, m = map(int, p.split("-"))
+        if p in existing_periods and p < previous(current, 7):
+            continue
+        base = f"rozklad-wynagrodzen-w-gospodarce-narodowej-w-{MONTHS[m-1]}-{y}-"
+        for suffix in ("r", "roku"):
+            url = GUS_PUBLICATIONS + base + suffix
+            try:
+                soup, source = html(url)
+                text = soup.get_text(" ", strip=True)
+                amount = median_from_text(text, p)
+                rows.append({"period": p, "median_gross_pln": amount,
+                             "institution": "GUS", "source": source})
+                break
+            except HTTPError as exc:
+                if exc.code != 404:
+                    raise
+            except ValueError:
+                continue
+    if not rows and not existing:
+        raise ValueError("No verified GUS wage median publication")
+    if not rows:
+        raise ValueError("No median publication could be revalidated")
+    return rows
+
+
+def fx_rows():
+    body, source = get(NBP)
+    table, = json.loads(body)
+    if table["table"] != "A":
+        raise ValueError("NBP returned a different table")
+    p = date.fromisoformat(table["effectiveDate"]).isoformat()
+    rates = {r["code"]: float(r["mid"]) for r in table["rates"]}
+    if not all(c in rates and rates[c] > 0 for c in ("EUR", "USD", "CHF", "GBP")):
+        raise ValueError("NBP rate missing")
+    return [{"period": p, "rates_pln": rates, "table_no": table["no"],
+             "institution": "NBP", "source": source}]
+
+
+def merge_series(name, incoming):
+    if not incoming:
+        raise ValueError("No observations")
+    path = DATA / "series" / (name + ".json")
+    old = read_json(path, [])
+    by_period = {r["period"]: r for r in old}
+    for row in incoming:
+        p = row["period"]
+        if p in by_period and row["source"] != by_period[p]["source"]:
+            # The source may change after a migration; preserve every commit in Git.
+            pass
+        by_period[p] = row
+    if old and max(r["period"] for r in incoming) < old[-1]["period"]:
+        raise ValueError("Source returned a series older than the stored latest reading")
+    rows = [by_period[p] for p in sorted(by_period)]
+    write_json(path, rows)
+    return rows
+
+
+def change(series, field, months):
+    latest = series[-1]
+    prior = next((r for r in series if r["period"] == previous(latest["period"], months)), None)
+    if prior is None:
+        return None
+    return round(latest[field] - prior[field], 4)
+
+
+def run():
+    collectors = {"cpi": cpi_rows, "registered_unemployment": unemployment_rows,
+                  "median_wage": median_rows, "nbp_fx": fx_rows}
+    latest = {"schema_version": 1, "series": {}}
+    status = {}
+    for name, collector in collectors.items():
+        try:
+            rows = merge_series(name, collector())
+            status[name] = {"ok": True, "latest_period": rows[-1]["period"]}
+        except Exception as exc:
+            print(f"{name}: {type(exc).__name__}: {exc}", file=sys.stderr)
+            rows = read_json(DATA / "series" / (name + ".json"), [])
+            status[name] = {"ok": False, "error": str(exc)[:500],
+                            "latest_period": rows[-1]["period"] if rows else None}
+        if not rows:
+            latest["series"][name] = None
+            continue
+        item = dict(rows[-1], collection_ok=status[name]["ok"])
+        if name == "cpi":
+            item["yoy_change_mom_pp"] = change(rows, "cpi_yoy_pct", 1)
+            item["yoy_change_yoy_pp"] = change(rows, "cpi_yoy_pct", 12)
+        elif name == "registered_unemployment":
+            item["change_mom_pp"] = change(rows, "rate_pct", 1)
+            item["change_yoy_pp"] = change(rows, "rate_pct", 12)
+        elif name == "median_wage":
+            item["change_mom_pln"] = change(rows, "median_gross_pln", 1)
+            item["change_yoy_pln"] = change(rows, "median_gross_pln", 12)
+        latest["series"][name] = item
+    write_json(DATA / "latest.json", latest)
+    write_json(DATA / "status.json", {"checked_utc_date": datetime.now(timezone.utc).date().isoformat(),
+                                     "sources": status})
+    return 0 if all(s["ok"] for s in status.values()) else 1
+
+
+if __name__ == "__main__":
+    sys.exit(run())
