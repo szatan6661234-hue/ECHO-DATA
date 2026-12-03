@@ -45,5 +45,38 @@ class CollectTests(unittest.TestCase):
                                          {"period":"2026-01","value":3.1}], "value", 1), -0.9)
 
 
+
+    def test_statutory_minimum_wage_periods(self):
+        from datetime import date
+        from unittest.mock import patch
+        with patch.object(collect, "TODAY", date(2026, 12, 3)):
+            by_period = {r["period"]: r["minimum_gross_pln"] for r in collect.minimum_wage_rows()}
+        self.assertEqual(by_period["2024-06"], 4242)
+        self.assertEqual(by_period["2024-07"], 4300)
+        self.assertEqual(by_period["2025-06"], 4666)
+        self.assertEqual(by_period["2026-06"], 4806)
+        self.assertNotIn("2027-01", by_period)
+        with patch.object(collect, "TODAY", date(2027, 1, 1)):
+            self.assertEqual(collect.minimum_wage_rows()[-1]["minimum_gross_pln"], 4950)
+        with patch.object(collect, "TODAY", date(2028, 1, 1)):
+            with self.assertRaises(ValueError):
+                collect.minimum_wage_rows()
+
+    def test_wage_relation_matches_period(self):
+        from unittest.mock import patch
+        data = {
+            "median_wage.json": [{"period": "2026-06", "median_gross_pln": 7574.76, "source": "GUS"}],
+            "minimum_wage.json": [
+                {"period": "2026-06", "minimum_gross_pln": 4806, "source": "law"},
+                {"period": "2027-01", "minimum_gross_pln": 4950, "source": "law"}
+            ]
+        }
+        with patch.object(collect, "read_json", side_effect=lambda path, default: data[path.name]):
+            row, = collect.wage_relation_rows()
+        self.assertEqual(row["minimum_gross_pln"], 4806)
+        self.assertAlmostEqual(row["median_to_minimum_pct"], 157.61, places=2)
+        self.assertEqual(row["difference_pln"], 2768.76)
+
+
 if __name__ == "__main__":
     unittest.main()

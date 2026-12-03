@@ -1,0 +1,32 @@
+[
+  {
+    "from": "2024-01",
+    "through": "2024-06",
+    "minimum_gross_pln": 4242,
+    "source": "https://eli.gov.pl/eli/DU/2023/1893"
+  },
+  {
+    "from": "2024-07",
+    "through": "2024-12",
+    "minimum_gross_pln": 4300,
+    "source": "https://eli.gov.pl/eli/DU/2023/1893"
+  },
+  {
+    "from": "2025-01",
+    "through": "2025-12",
+    "minimum_gross_pln": 4666,
+    "source": "https://eli.gov.pl/eli/DU/2024/1362"
+  },
+  {
+    "from": "2026-01",
+    "through": "2026-12",
+    "minimum_gross_pln": 4806,
+    "source": "https://eli.gov.pl/eli/DU/2025/1242"
+  },
+  {
+    "from": "2027-01",
+    "through": "2027-12",
+    "minimum_gross_pln": 4950,
+    "source": "https://eli.gov.pl/eli/DU/2026/1213"
+  }
+]

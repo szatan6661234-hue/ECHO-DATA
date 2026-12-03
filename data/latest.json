@@ -106,7 +106,7 @@
       "table_no": "235/A/NBP/2026"
     },
     "registered_unemployment": {
-      "change_mom_pp": 0.0,
+      "change_mom_pp": 0,
       "change_yoy_pp": 0.2,
       "collection_ok": true,
       "institution": "GUS",
@@ -120,30 +120,6 @@
       "national_rate_pct": 5.8,
       "period": "2026-10",
       "regions": {
-        "02": {
-          "change_yoy_pp": 0.3,
-          "name": "dolnośląskie",
-          "rate_pct": 5.5,
-          "teryt": "02"
-        },
-        "04": {
-          "change_yoy_pp": 0.0,
-          "name": "kujawsko-pomorskie",
-          "rate_pct": 7.7,
-          "teryt": "04"
-        },
-        "06": {
-          "change_yoy_pp": 0.1,
-          "name": "lubelskie",
-          "rate_pct": 8.0,
-          "teryt": "06"
-        },
-        "08": {
-          "change_yoy_pp": 0.4,
-          "name": "lubuskie",
-          "rate_pct": 5.9,
-          "teryt": "08"
-        },
         "10": {
           "change_yoy_pp": 0.2,
           "name": "łódzkie",
@@ -153,7 +129,7 @@
         "12": {
           "change_yoy_pp": 0.4,
           "name": "małopolskie",
-          "rate_pct": 5.0,
+          "rate_pct": 5,
           "teryt": "12"
         },
         "14": {
@@ -163,15 +139,15 @@
           "teryt": "14"
         },
         "16": {
-          "change_yoy_pp": 0.0,
+          "change_yoy_pp": 0,
           "name": "opolskie",
           "rate_pct": 6.2,
           "teryt": "16"
         },
         "18": {
-          "change_yoy_pp": 0.0,
+          "change_yoy_pp": 0,
           "name": "podkarpackie",
-          "rate_pct": 9.0,
+          "rate_pct": 9,
           "teryt": "18"
         },
         "20": {
@@ -215,9 +191,204 @@
           "name": "zachodniopomorskie",
           "rate_pct": 7.8,
           "teryt": "32"
+        },
+        "02": {
+          "change_yoy_pp": 0.3,
+          "name": "dolnośląskie",
+          "rate_pct": 5.5,
+          "teryt": "02"
+        },
+        "04": {
+          "change_yoy_pp": 0,
+          "name": "kujawsko-pomorskie",
+          "rate_pct": 7.7,
+          "teryt": "04"
+        },
+        "06": {
+          "change_yoy_pp": 0.1,
+          "name": "lubelskie",
+          "rate_pct": 8,
+          "teryt": "06"
+        },
+        "08": {
+          "change_yoy_pp": 0.4,
+          "name": "lubuskie",
+          "rate_pct": 5.9,
+          "teryt": "08"
         }
       },
       "source": "https://ssgk.stat.gov.pl/Rynek_pracy.html"
+    },
+    "minimum_wage": {
+      "period": "2026-12",
+      "minimum_gross_pln": 4806,
+      "institution": "Rada Ministrów",
+      "source": "https://eli.gov.pl/eli/DU/2025/1242",
+      "effective_from": "2026-01",
+      "effective_through": "2026-12",
+      "method": "enacted statutory schedule, verified official regulation",
+      "collection_ok": true,
+      "by_period": {
+        "2024-01": {
+          "minimum_gross_pln": 4242,
+          "source": "https://eli.gov.pl/eli/DU/2023/1893"
+        },
+        "2024-02": {
+          "minimum_gross_pln": 4242,
+          "source": "https://eli.gov.pl/eli/DU/2023/1893"
+        },
+        "2024-03": {
+          "minimum_gross_pln": 4242,
+          "source": "https://eli.gov.pl/eli/DU/2023/1893"
+        },
+        "2024-04": {
+          "minimum_gross_pln": 4242,
+          "source": "https://eli.gov.pl/eli/DU/2023/1893"
+        },
+        "2024-05": {
+          "minimum_gross_pln": 4242,
+          "source": "https://eli.gov.pl/eli/DU/2023/1893"
+        },
+        "2024-06": {
+          "minimum_gross_pln": 4242,
+          "source": "https://eli.gov.pl/eli/DU/2023/1893"
+        },
+        "2024-07": {
+          "minimum_gross_pln": 4300,
+          "source": "https://eli.gov.pl/eli/DU/2023/1893"
+        },
+        "2024-08": {
+          "minimum_gross_pln": 4300,
+          "source": "https://eli.gov.pl/eli/DU/2023/1893"
+        },
+        "2024-09": {
+          "minimum_gross_pln": 4300,
+          "source": "https://eli.gov.pl/eli/DU/2023/1893"
+        },
+        "2024-10": {
+          "minimum_gross_pln": 4300,
+          "source": "https://eli.gov.pl/eli/DU/2023/1893"
+        },
+        "2024-11": {
+          "minimum_gross_pln": 4300,
+          "source": "https://eli.gov.pl/eli/DU/2023/1893"
+        },
+        "2024-12": {
+          "minimum_gross_pln": 4300,
+          "source": "https://eli.gov.pl/eli/DU/2023/1893"
+        },
+        "2025-01": {
+          "minimum_gross_pln": 4666,
+          "source": "https://eli.gov.pl/eli/DU/2024/1362"
+        },
+        "2025-02": {
+          "minimum_gross_pln": 4666,
+          "source": "https://eli.gov.pl/eli/DU/2024/1362"
+        },
+        "2025-03": {
+          "minimum_gross_pln": 4666,
+          "source": "https://eli.gov.pl/eli/DU/2024/1362"
+        },
+        "2025-04": {
+          "minimum_gross_pln": 4666,
+          "source": "https://eli.gov.pl/eli/DU/2024/1362"
+        },
+        "2025-05": {
+          "minimum_gross_pln": 4666,
+          "source": "https://eli.gov.pl/eli/DU/2024/1362"
+        },
+        "2025-06": {
+          "minimum_gross_pln": 4666,
+          "source": "https://eli.gov.pl/eli/DU/2024/1362"
+        },
+        "2025-07": {
+          "minimum_gross_pln": 4666,
+          "source": "https://eli.gov.pl/eli/DU/2024/1362"
+        },
+        "2025-08": {
+          "minimum_gross_pln": 4666,
+          "source": "https://eli.gov.pl/eli/DU/2024/1362"
+        },
+        "2025-09": {
+          "minimum_gross_pln": 4666,
+          "source": "https://eli.gov.pl/eli/DU/2024/1362"
+        },
+        "2025-10": {
+          "minimum_gross_pln": 4666,
+          "source": "https://eli.gov.pl/eli/DU/2024/1362"
+        },
+        "2025-11": {
+          "minimum_gross_pln": 4666,
+          "source": "https://eli.gov.pl/eli/DU/2024/1362"
+        },
+        "2025-12": {
+          "minimum_gross_pln": 4666,
+          "source": "https://eli.gov.pl/eli/DU/2024/1362"
+        },
+        "2026-01": {
+          "minimum_gross_pln": 4806,
+          "source": "https://eli.gov.pl/eli/DU/2025/1242"
+        },
+        "2026-02": {
+          "minimum_gross_pln": 4806,
+          "source": "https://eli.gov.pl/eli/DU/2025/1242"
+        },
+        "2026-03": {
+          "minimum_gross_pln": 4806,
+          "source": "https://eli.gov.pl/eli/DU/2025/1242"
+        },
+        "2026-04": {
+          "minimum_gross_pln": 4806,
+          "source": "https://eli.gov.pl/eli/DU/2025/1242"
+        },
+        "2026-05": {
+          "minimum_gross_pln": 4806,
+          "source": "https://eli.gov.pl/eli/DU/2025/1242"
+        },
+        "2026-06": {
+          "minimum_gross_pln": 4806,
+          "source": "https://eli.gov.pl/eli/DU/2025/1242"
+        },
+        "2026-07": {
+          "minimum_gross_pln": 4806,
+          "source": "https://eli.gov.pl/eli/DU/2025/1242"
+        },
+        "2026-08": {
+          "minimum_gross_pln": 4806,
+          "source": "https://eli.gov.pl/eli/DU/2025/1242"
+        },
+        "2026-09": {
+          "minimum_gross_pln": 4806,
+          "source": "https://eli.gov.pl/eli/DU/2025/1242"
+        },
+        "2026-10": {
+          "minimum_gross_pln": 4806,
+          "source": "https://eli.gov.pl/eli/DU/2025/1242"
+        },
+        "2026-11": {
+          "minimum_gross_pln": 4806,
+          "source": "https://eli.gov.pl/eli/DU/2025/1242"
+        },
+        "2026-12": {
+          "minimum_gross_pln": 4806,
+          "source": "https://eli.gov.pl/eli/DU/2025/1242"
+        }
+      }
+    },
+    "wage_relation": {
+      "period": "2026-06",
+      "median_gross_pln": 7574.76,
+      "minimum_gross_pln": 4806,
+      "median_to_minimum_pct": 157.6105,
+      "median_above_minimum_pct": 57.6105,
+      "minimum_to_median_pct": 63.4476,
+      "difference_pln": 2768.76,
+      "institution": "GUS / Rada Ministrów",
+      "source": "https://publikacje.new.stat.gov.pl/portal-publikacje/rozklad-wynagrodzen-w-gospodarce-narodowej-w-czerwcu-2026-r",
+      "minimum_source": "https://eli.gov.pl/eli/DU/2025/1242",
+      "collection_ok": true,
+      "ratio_change_mom_pp": 0.5085,
+      "ratio_change_yoy_pp": 4.6261
     }
   }
 }

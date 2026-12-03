@@ -575,11 +575,63 @@ def bael_rows():
     return list(rows.values())
 
 
+
+def minimum_wage_rows():
+    # Versioned statutory amounts, checked against published regulations.
+    # No extrapolation beyond the last year covered by an enacted regulation.
+    schedule = read_json(ROOT / "config" / "minimum_wage_schedule.json", [])
+    current = TODAY.strftime("%Y-%m")
+    rows = []
+    for entry in schedule:
+        p = entry["from"]
+        while p <= entry["through"] and p <= current:
+            amount = entry["minimum_gross_pln"]
+            if not isinstance(amount, (int, float)) or not 1000 <= amount <= 30000:
+                raise ValueError("Invalid statutory minimum wage")
+            rows.append({"period": p, "minimum_gross_pln": amount,
+                         "institution": "Rada Ministrów", "source": entry["source"],
+                         "effective_from": entry["from"],
+                         "effective_through": entry["through"],
+                         "method": "enacted statutory schedule, verified official regulation"})
+            y, m = map(int, p.split("-"))
+            p = period(y + (m == 12), m % 12 + 1)
+    if len({r["period"] for r in rows}) != len(rows):
+        raise ValueError("Overlapping statutory minimum wage periods")
+    if not any(r["period"] == current for r in rows):
+        raise ValueError("No verified statutory minimum wage for current month; update legal schedule")
+    return rows
+
+
+def wage_relation_rows():
+    median = read_json(DATA / "series" / "median_wage.json", [])
+    minimum = {r["period"]: r for r in read_json(DATA / "series" / "minimum_wage.json", [])}
+    rows = []
+    for med in median:
+        floor = minimum.get(med["period"])
+        if not floor:
+            continue
+        a, b = med["median_gross_pln"], floor["minimum_gross_pln"]
+        if a <= 0 or b <= 0:
+            raise ValueError("Nonpositive wage")
+        rows.append({"period": med["period"], "median_gross_pln": a,
+                     "minimum_gross_pln": b,
+                     "median_to_minimum_pct": round(a / b * 100, 4),
+                     "median_above_minimum_pct": round((a / b - 1) * 100, 4),
+                     "minimum_to_median_pct": round(b / a * 100, 4),
+                     "difference_pln": round(a - b, 2),
+                     "institution": "GUS / Rada Ministrów",
+                     "source": med["source"], "minimum_source": floor["source"]})
+    if not rows or rows[-1]["period"] != median[-1]["period"]:
+        raise ValueError("Latest wage median lacks matching statutory minimum")
+    return rows
+
+
 def run():
     collectors = {"cpi": cpi_rows, "registered_unemployment": unemployment_rows,
                   "median_wage": median_rows, "nbp_fx": fx_rows,
                   "cpi_flash": flash_rows, "registered_unemployment_regions": region_rows,
-                  "bael": bael_rows}
+                  "bael": bael_rows, "minimum_wage": minimum_wage_rows,
+                  "wage_relation": wage_relation_rows}
     latest = {"schema_version": 1, "series": {}}
     status = {}
     for name, collector in collectors.items():
@@ -604,6 +656,15 @@ def run():
         elif name == "median_wage":
             item["change_mom_pln"] = change(rows, "median_gross_pln", 1)
             item["change_yoy_pln"] = change(rows, "median_gross_pln", 12)
+        if name == "minimum_wage":
+            item["by_period"] = {r["period"]: {"minimum_gross_pln": r["minimum_gross_pln"],
+                                              "source": r["source"]} for r in rows}
+        if name == "wage_relation":
+            item["ratio_change_mom_pp"] = change(rows, "median_to_minimum_pct", 1)
+            item["ratio_change_yoy_pp"] = change(rows, "median_to_minimum_pct", 12)
+            if not status.get("median_wage", {}).get("ok") or not status.get("minimum_wage", {}).get("ok"):
+                status[name]["ok"] = False
+                item["collection_ok"] = False
         if name == "bael":
             required = ("long_term_share_pct", "long_term_unemployed_count", "working_age_population", "mean_search_months", "change_qoq_pp", "change_yoy_pp")
             missing = [k for k in required if item.get(k) is None]

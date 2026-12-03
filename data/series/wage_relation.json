@@ -1,0 +1,74 @@
+[
+  {
+    "period": "2025-06",
+    "median_gross_pln": 7138.25,
+    "minimum_gross_pln": 4666,
+    "median_to_minimum_pct": 152.9844,
+    "median_above_minimum_pct": 52.9844,
+    "minimum_to_median_pct": 65.3662,
+    "difference_pln": 2472.25,
+    "institution": "GUS / Rada Ministrów",
+    "source": "https://publikacje.new.stat.gov.pl/portal-publikacje/rozklad-wynagrodzen-w-gospodarce-narodowej-w-czerwcu-2025-r",
+    "minimum_source": "https://eli.gov.pl/eli/DU/2024/1362"
+  },
+  {
+    "period": "2025-08",
+    "median_gross_pln": 7280,
+    "minimum_gross_pln": 4666,
+    "median_to_minimum_pct": 156.0223,
+    "median_above_minimum_pct": 56.0223,
+    "minimum_to_median_pct": 64.0934,
+    "difference_pln": 2614,
+    "institution": "GUS / Rada Ministrów",
+    "source": "https://publikacje.new.stat.gov.pl/portal-publikacje/rozklad-wynagrodzen-w-gospodarce-narodowej-w-sierpniu-2025-r",
+    "minimum_source": "https://eli.gov.pl/eli/DU/2024/1362"
+  },
+  {
+    "period": "2026-03",
+    "median_gross_pln": 7530.45,
+    "minimum_gross_pln": 4806,
+    "median_to_minimum_pct": 156.6885,
+    "median_above_minimum_pct": 56.6885,
+    "minimum_to_median_pct": 63.8209,
+    "difference_pln": 2724.45,
+    "institution": "GUS / Rada Ministrów",
+    "source": "https://publikacje.new.stat.gov.pl/portal-publikacje/rozklad-wynagrodzen-w-gospodarce-narodowej-w-marcu-2026-r",
+    "minimum_source": "https://eli.gov.pl/eli/DU/2025/1242"
+  },
+  {
+    "period": "2026-04",
+    "median_gross_pln": 7695,
+    "minimum_gross_pln": 4806,
+    "median_to_minimum_pct": 160.1124,
+    "median_above_minimum_pct": 60.1124,
+    "minimum_to_median_pct": 62.4561,
+    "difference_pln": 2889,
+    "institution": "GUS / Rada Ministrów",
+    "source": "https://publikacje.new.stat.gov.pl/portal-publikacje/rozklad-wynagrodzen-w-gospodarce-narodowej-w-kwietniu-2026-r",
+    "minimum_source": "https://eli.gov.pl/eli/DU/2025/1242"
+  },
+  {
+    "period": "2026-05",
+    "median_gross_pln": 7550.32,
+    "minimum_gross_pln": 4806,
+    "median_to_minimum_pct": 157.102,
+    "median_above_minimum_pct": 57.102,
+    "minimum_to_median_pct": 63.6529,
+    "difference_pln": 2744.32,
+    "institution": "GUS / Rada Ministrów",
+    "source": "https://publikacje.new.stat.gov.pl/portal-publikacje/rozklad-wynagrodzen-w-gospodarce-narodowej-w-maju-2026-r",
+    "minimum_source": "https://eli.gov.pl/eli/DU/2025/1242"
+  },
+  {
+    "period": "2026-06",
+    "median_gross_pln": 7574.76,
+    "minimum_gross_pln": 4806,
+    "median_to_minimum_pct": 157.6105,
+    "median_above_minimum_pct": 57.6105,
+    "minimum_to_median_pct": 63.4476,
+    "difference_pln": 2768.76,
+    "institution": "GUS / Rada Ministrów",
+    "source": "https://publikacje.new.stat.gov.pl/portal-publikacje/rozklad-wynagrodzen-w-gospodarce-narodowej-w-czerwcu-2026-r",
+    "minimum_source": "https://eli.gov.pl/eli/DU/2025/1242"
+  }
+]
