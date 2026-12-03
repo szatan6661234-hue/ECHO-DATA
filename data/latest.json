@@ -12,6 +12,25 @@
       "yoy_change_mom_pp": -0.6,
       "yoy_change_yoy_pp": 0.7
     },
+    "cpi_current": {
+      "collection_ok": true,
+      "cpi_mom_pct": -0.2,
+      "cpi_yoy_pct": 3.1,
+      "institution": "GUS",
+      "period": "2026-11",
+      "release_type": "flash_estimate",
+      "source": "https://publikacje.new.stat.gov.pl/portal-publikacje/szybki-szacunek-wskaznika-cen-towarow-i-uslug-konsumpcyjnych-w-listopadzie-2026-r",
+      "yoy_change_mom_pp": -0.4
+    },
+    "cpi_flash": {
+      "collection_ok": true,
+      "cpi_mom_pct": -0.2,
+      "cpi_yoy_pct": 3.1,
+      "institution": "GUS",
+      "period": "2026-11",
+      "release_type": "flash_estimate",
+      "source": "https://publikacje.new.stat.gov.pl/portal-publikacje/szybki-szacunek-wskaznika-cen-towarow-i-uslug-konsumpcyjnych-w-listopadzie-2026-r"
+    },
     "median_wage": {
       "change_mom_pln": 24.44,
       "change_yoy_pln": 436.51,
@@ -70,6 +89,111 @@
       "period": "2026-10",
       "rate_pct": 5.8,
       "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+    },
+    "registered_unemployment_regions": {
+      "collection_ok": true,
+      "institution": "GUS",
+      "national_rate_pct": 5.8,
+      "period": "2026-10",
+      "regions": {
+        "02": {
+          "change_yoy_pp": 0.3,
+          "name": "dolnośląskie",
+          "rate_pct": 5.5,
+          "teryt": "02"
+        },
+        "04": {
+          "change_yoy_pp": 0.0,
+          "name": "kujawsko-pomorskie",
+          "rate_pct": 7.7,
+          "teryt": "04"
+        },
+        "06": {
+          "change_yoy_pp": 0.1,
+          "name": "lubelskie",
+          "rate_pct": 8.0,
+          "teryt": "06"
+        },
+        "08": {
+          "change_yoy_pp": 0.4,
+          "name": "lubuskie",
+          "rate_pct": 5.9,
+          "teryt": "08"
+        },
+        "10": {
+          "change_yoy_pp": 0.2,
+          "name": "łódzkie",
+          "rate_pct": 6.4,
+          "teryt": "10"
+        },
+        "12": {
+          "change_yoy_pp": 0.4,
+          "name": "małopolskie",
+          "rate_pct": 5.0,
+          "teryt": "12"
+        },
+        "14": {
+          "change_yoy_pp": 0.1,
+          "name": "mazowieckie",
+          "rate_pct": 4.4,
+          "teryt": "14"
+        },
+        "16": {
+          "change_yoy_pp": 0.0,
+          "name": "opolskie",
+          "rate_pct": 6.2,
+          "teryt": "16"
+        },
+        "18": {
+          "change_yoy_pp": 0.0,
+          "name": "podkarpackie",
+          "rate_pct": 9.0,
+          "teryt": "18"
+        },
+        "20": {
+          "change_yoy_pp": 0.1,
+          "name": "podlaskie",
+          "rate_pct": 7.4,
+          "teryt": "20"
+        },
+        "22": {
+          "change_yoy_pp": 0.2,
+          "name": "pomorskie",
+          "rate_pct": 5.4,
+          "teryt": "22"
+        },
+        "24": {
+          "change_yoy_pp": 0.5,
+          "name": "śląskie",
+          "rate_pct": 4.8,
+          "teryt": "24"
+        },
+        "26": {
+          "change_yoy_pp": 0.3,
+          "name": "świętokrzyskie",
+          "rate_pct": 8.4,
+          "teryt": "26"
+        },
+        "28": {
+          "change_yoy_pp": 0.3,
+          "name": "warmińsko-mazurskie",
+          "rate_pct": 9.3,
+          "teryt": "28"
+        },
+        "30": {
+          "change_yoy_pp": 0.3,
+          "name": "wielkopolskie",
+          "rate_pct": 3.8,
+          "teryt": "30"
+        },
+        "32": {
+          "change_yoy_pp": 0.4,
+          "name": "zachodniopomorskie",
+          "rate_pct": 7.8,
+          "teryt": "32"
+        }
+      },
+      "source": "https://ssgk.stat.gov.pl/Rynek_pracy.html"
     }
   }
 }

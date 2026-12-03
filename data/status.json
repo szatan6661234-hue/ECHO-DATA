@@ -5,6 +5,10 @@
       "latest_period": "2026-10",
       "ok": true
     },
+    "cpi_flash": {
+      "latest_period": "2026-11",
+      "ok": true
+    },
     "median_wage": {
       "latest_period": "2026-06",
       "ok": true
@@ -14,6 +18,10 @@
       "ok": true
     },
     "registered_unemployment": {
+      "latest_period": "2026-10",
+      "ok": true
+    },
+    "registered_unemployment_regions": {
       "latest_period": "2026-10",
       "ok": true
     }
