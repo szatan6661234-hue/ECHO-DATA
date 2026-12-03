@@ -1,6 +1,10 @@
 {
   "checked_utc_date": "2026-12-03",
   "sources": {
+    "bael": {
+      "latest_period": "2026-Q3",
+      "ok": true
+    },
     "cpi": {
       "latest_period": "2026-10",
       "ok": true

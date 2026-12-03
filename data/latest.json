@@ -1,6 +1,29 @@
 {
   "schema_version": 1,
   "series": {
+    "bael": {
+      "change_qoq_pp": 0.3,
+      "change_yoy_pp": null,
+      "collection_ok": true,
+      "institution": "GUS",
+      "labour_force_count": 17904000,
+      "long_term_count_method": "estimated from published share and rounded count; rounded to thousands",
+      "long_term_definition": "13 miesięcy lub dłużej",
+      "long_term_share_pct": null,
+      "long_term_unemployed_count": null,
+      "mean_search_months": 8.4,
+      "period": "2026-Q3",
+      "rate_method": "published",
+      "rate_pct": 3.5,
+      "release_type": "BAEL quarterly",
+      "source": "https://ssgk.stat.gov.pl/Rynek_pracy_BAEL.html",
+      "unemployed_count": 632000,
+      "working_age_definition": "BAEL: ludność rezydująca w mieszkaniach; K 18–59, M 18–64",
+      "working_age_method": "sum of published active and inactive working-age residents (rounded thousands)",
+      "working_age_period": "2026-Q3",
+      "working_age_population": 20583000,
+      "working_age_source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/pracujacy-bezrobotni-bierni-zawodowo-wg-bael/pracujacy-bezrobotni-i-bierni-zawodowo-wyniki-wstepne-badania-aktywnosci-ekonomicznej-ludnosci-w-3-kwartale-2026-r-,12,70.html"
+    },
     "cpi": {
       "collection_ok": true,
       "cpi_mom_pct": -0.4,
