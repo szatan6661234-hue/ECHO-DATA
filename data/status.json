@@ -1,12 +1,12 @@
 {
-  "checked_utc_date": "2026-12-08",
+  "checked_utc_date": "2026-12-09",
   "sources": {
     "bael": {
       "latest_period": "2026-Q3",
       "ok": true
     },
     "brent_oil": {
-      "latest_period": "2026-12-01",
+      "latest_period": "2026-12-08",
       "ok": true
     },
     "cpi": {
@@ -26,7 +26,7 @@
       "ok": true
     },
     "nbp_fx": {
-      "latest_period": "2026-12-08",
+      "latest_period": "2026-12-09",
       "ok": true
     },
     "nbp_rates": {
