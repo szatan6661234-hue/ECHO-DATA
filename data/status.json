@@ -1,5 +1,5 @@
 {
-  "checked_utc_date": "2026-12-10",
+  "checked_utc_date": "2026-12-11",
   "sources": {
     "bael": {
       "latest_period": "2026-Q3",
@@ -26,7 +26,7 @@
       "ok": true
     },
     "nbp_fx": {
-      "latest_period": "2026-12-10",
+      "latest_period": "2026-12-11",
       "ok": true
     },
     "nbp_rates": {
