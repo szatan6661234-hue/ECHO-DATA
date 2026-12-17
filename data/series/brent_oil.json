@@ -2623,5 +2623,40 @@
     "period": "2026-12-08",
     "source": "https://www.eia.gov/dnav/pet/hist/rbrted.htm",
     "usd_per_barrel": 101.36
+  },
+  {
+    "benchmark": "Europe Brent spot FOB",
+    "institution": "EIA",
+    "period": "2026-12-09",
+    "source": "https://www.eia.gov/dnav/pet/hist/rbrted.htm",
+    "usd_per_barrel": 95.7
+  },
+  {
+    "benchmark": "Europe Brent spot FOB",
+    "institution": "EIA",
+    "period": "2026-12-10",
+    "source": "https://www.eia.gov/dnav/pet/hist/rbrted.htm",
+    "usd_per_barrel": 90.83
+  },
+  {
+    "benchmark": "Europe Brent spot FOB",
+    "institution": "EIA",
+    "period": "2026-12-11",
+    "source": "https://www.eia.gov/dnav/pet/hist/rbrted.htm",
+    "usd_per_barrel": 84.37
+  },
+  {
+    "benchmark": "Europe Brent spot FOB",
+    "institution": "EIA",
+    "period": "2026-12-14",
+    "source": "https://www.eia.gov/dnav/pet/hist/rbrted.htm",
+    "usd_per_barrel": 84.28
+  },
+  {
+    "benchmark": "Europe Brent spot FOB",
+    "institution": "EIA",
+    "period": "2026-12-15",
+    "source": "https://www.eia.gov/dnav/pet/hist/rbrted.htm",
+    "usd_per_barrel": 83.33
   }
 ]
