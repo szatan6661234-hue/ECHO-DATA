@@ -1,5 +1,5 @@
 {
-  "checked_utc_date": "2026-12-22",
+  "checked_utc_date": "2026-12-23",
   "sources": {
     "bael": {
       "latest_period": "2026-Q3",
@@ -18,15 +18,16 @@
       "ok": true
     },
     "median_wage": {
+      "error": "HTTP Error 403: Forbidden",
       "latest_period": "2026-06",
-      "ok": true
+      "ok": false
     },
     "minimum_wage": {
       "latest_period": "2026-12",
       "ok": true
     },
     "nbp_fx": {
-      "latest_period": "2026-12-22",
+      "latest_period": "2026-12-23",
       "ok": true
     },
     "nbp_rates": {
@@ -38,12 +39,13 @@
       "ok": true
     },
     "registered_unemployment_regions": {
+      "error": "Regional table: national rate/period not confirmed in national series",
       "latest_period": "2026-10",
-      "ok": true
+      "ok": false
     },
     "wage_relation": {
       "latest_period": "2026-06",
-      "ok": true
+      "ok": false
     }
   }
 }
