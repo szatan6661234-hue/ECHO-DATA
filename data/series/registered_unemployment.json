@@ -772,5 +772,11 @@
     "period": "2026-10",
     "rate_pct": 5.8,
     "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
+  },
+  {
+    "institution": "GUS",
+    "period": "2026-11",
+    "rate_pct": 5.8,
+    "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
   }
 ]

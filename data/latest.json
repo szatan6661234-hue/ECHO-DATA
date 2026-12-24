@@ -27,13 +27,13 @@
     },
     "brent_oil": {
       "benchmark": "Europe Brent spot FOB",
-      "change_usd": -0.95,
+      "change_usd": 1.04,
       "collection_ok": true,
       "institution": "EIA",
-      "period": "2026-12-15",
-      "previous_period": "2026-12-14",
+      "period": "2026-12-22",
+      "previous_period": "2026-12-21",
       "source": "https://www.eia.gov/dnav/pet/hist/rbrted.htm",
-      "usd_per_barrel": 83.33
+      "usd_per_barrel": 93.05
     },
     "cpi": {
       "collection_ok": true,
@@ -475,15 +475,15 @@
       "change_yoy_pp": 0.2,
       "collection_ok": true,
       "institution": "GUS",
-      "period": "2026-10",
+      "period": "2026-11",
       "rate_pct": 5.8,
       "source": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html"
     },
     "registered_unemployment_regions": {
-      "collection_ok": false,
+      "collection_ok": true,
       "institution": "GUS",
       "national_rate_pct": 5.8,
-      "period": "2026-10",
+      "period": "2026-11",
       "regions": {
         "02": {
           "change_yoy_pp": 0.3,
@@ -498,21 +498,21 @@
           "teryt": "04"
         },
         "06": {
-          "change_yoy_pp": 0.1,
+          "change_yoy_pp": 0.0,
           "name": "lubelskie",
           "rate_pct": 8.0,
           "teryt": "06"
         },
         "08": {
-          "change_yoy_pp": 0.4,
+          "change_yoy_pp": 0.3,
           "name": "lubuskie",
           "rate_pct": 5.9,
           "teryt": "08"
         },
         "10": {
-          "change_yoy_pp": 0.2,
+          "change_yoy_pp": 0.1,
           "name": "łódzkie",
-          "rate_pct": 6.4,
+          "rate_pct": 6.3,
           "teryt": "10"
         },
         "12": {
@@ -534,37 +534,37 @@
           "teryt": "16"
         },
         "18": {
-          "change_yoy_pp": 0.0,
+          "change_yoy_pp": -0.1,
           "name": "podkarpackie",
           "rate_pct": 9.0,
           "teryt": "18"
         },
         "20": {
-          "change_yoy_pp": 0.1,
+          "change_yoy_pp": 0.2,
           "name": "podlaskie",
-          "rate_pct": 7.4,
+          "rate_pct": 7.5,
           "teryt": "20"
         },
         "22": {
-          "change_yoy_pp": 0.2,
+          "change_yoy_pp": 0.1,
           "name": "pomorskie",
           "rate_pct": 5.4,
           "teryt": "22"
         },
         "24": {
-          "change_yoy_pp": 0.5,
+          "change_yoy_pp": 0.3,
           "name": "śląskie",
-          "rate_pct": 4.8,
+          "rate_pct": 4.7,
           "teryt": "24"
         },
         "26": {
           "change_yoy_pp": 0.3,
           "name": "świętokrzyskie",
-          "rate_pct": 8.4,
+          "rate_pct": 8.5,
           "teryt": "26"
         },
         "28": {
-          "change_yoy_pp": 0.3,
+          "change_yoy_pp": 0.2,
           "name": "warmińsko-mazurskie",
           "rate_pct": 9.3,
           "teryt": "28"
@@ -578,7 +578,7 @@
         "32": {
           "change_yoy_pp": 0.4,
           "name": "zachodniopomorskie",
-          "rate_pct": 7.8,
+          "rate_pct": 7.9,
           "teryt": "32"
         }
       },

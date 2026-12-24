@@ -1,12 +1,12 @@
 {
-  "checked_utc_date": "2026-12-23",
+  "checked_utc_date": "2026-12-24",
   "sources": {
     "bael": {
       "latest_period": "2026-Q3",
       "ok": true
     },
     "brent_oil": {
-      "latest_period": "2026-12-15",
+      "latest_period": "2026-12-22",
       "ok": true
     },
     "cpi": {
@@ -35,13 +35,12 @@
       "ok": true
     },
     "registered_unemployment": {
-      "latest_period": "2026-10",
+      "latest_period": "2026-11",
       "ok": true
     },
     "registered_unemployment_regions": {
-      "error": "Regional table: national rate/period not confirmed in national series",
-      "latest_period": "2026-10",
-      "ok": false
+      "latest_period": "2026-11",
+      "ok": true
     },
     "wage_relation": {
       "latest_period": "2026-06",
