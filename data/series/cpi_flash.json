@@ -14,5 +14,13 @@
     "period": "2026-11",
     "release_type": "flash_estimate",
     "source": "https://publikacje.new.stat.gov.pl/portal-publikacje/szybki-szacunek-wskaznika-cen-towarow-i-uslug-konsumpcyjnych-w-listopadzie-2026-r"
+  },
+  {
+    "cpi_mom_pct": 0.1,
+    "cpi_yoy_pct": 3.2,
+    "institution": "GUS",
+    "period": "2026-12",
+    "release_type": "flash_estimate",
+    "source": "https://publikacje.new.stat.gov.pl/portal-publikacje/szybki-szacunek-wskaznika-cen-towarow-i-uslug-konsumpcyjnych-w-grudniu-2026-r"
   }
 ]
