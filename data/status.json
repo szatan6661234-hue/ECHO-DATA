@@ -1,5 +1,5 @@
 {
-  "checked_utc_date": "2026-12-31",
+  "checked_utc_date": "2027-01-01",
   "sources": {
     "bael": {
       "latest_period": "2026-Q3",
@@ -23,7 +23,7 @@
       "ok": false
     },
     "minimum_wage": {
-      "latest_period": "2026-12",
+      "latest_period": "2027-01",
       "ok": true
     },
     "nbp_fx": {

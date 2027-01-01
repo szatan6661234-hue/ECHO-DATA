@@ -219,16 +219,20 @@
         "2026-12": {
           "minimum_gross_pln": 4806,
           "source": "https://eli.gov.pl/eli/DU/2025/1242"
+        },
+        "2027-01": {
+          "minimum_gross_pln": 4950,
+          "source": "https://eli.gov.pl/eli/DU/2026/1213"
         }
       },
       "collection_ok": true,
-      "effective_from": "2026-01",
-      "effective_through": "2026-12",
+      "effective_from": "2027-01",
+      "effective_through": "2027-12",
       "institution": "Rada Ministrów",
       "method": "enacted statutory schedule, verified official regulation",
-      "minimum_gross_pln": 4806,
-      "period": "2026-12",
-      "source": "https://eli.gov.pl/eli/DU/2025/1242"
+      "minimum_gross_pln": 4950,
+      "period": "2027-01",
+      "source": "https://eli.gov.pl/eli/DU/2026/1213"
     },
     "nbp_fx": {
       "change_pln": {
